@@ -1,0 +1,47 @@
+docker下安装说明：（只能在车载终端系统使用）
+
+卸载容器（如果有的话）
+container stop SCGBServer
+container uninstall SCGBServer
+
+安装容器
+container install SCGBServer --hostnet
+
+安装APP
+appm -i -c SCGBServer -f SCbSigServer.tar
+appm -i -c SCGBServer -f SCMediaServer.tar
+
+进入docker
+docker exec -it SCGBServer sh
+
+修改配置文件
+cd /usr/local/extapps/SCbSigServer/bin
+vi config.json
+修改cascade.ip、cascade.id、cascade.domain、cascade.port、cascade.password为上级平台所提供信息即可
+修改sip.ip、sip.monitor-ip为本机ip（局域网ip），sip.port需和cascade.port相同，sip.id、sip.domain、sip.password，并提供给下级平台
+
+cd /usr/local/extapps/SCMediaServer/bin
+vi config.ini
+修改http.port为18082
+
+
+重启APP
+appm -S -c SCGBServer -n SCbSigServer
+appm -S -c SCGBServer -n SCMediaServer 
+appm -s -c SCGBServer -n SCbSigServer
+appm -s -c SCGBServer -n SCMediaServer
+
+如果想看打印日志，可以用如下命令
+appm -D -c SCGBServer -n SCbSigServer on
+appm -D -c SCGBServer -n SCMediaServer on
+
+docker logs -f SCGBServer 
+
+说明：
+代码支持4G卡级联，只需将cascade.ip修改为所需级联的上级IP即可
+
+注意：
+一、目前容器重启会导致配置文件被修改，需要再次手动修改配置文件
+二、此代码仅能用于车载终端系统，其它系统不支持 --hostnet 参数，所以会有端口限制问题，可以考虑如下方式创建容器
+container install SCGBServer -v /data/app/:/data/app/ -p 5060:5060/tcp -p 5060:5060/udp -p 5065:5065/tcp -p 5065:5065/udp -p 1935:1935/tcp -p 1935:1935/udp -p 9000:9000/tcp -p 9000:9000/udp -p 19350:19350/tcp -p 19350:19350/udp -p 554:554/tcp -p 554:554/udp -p 30000-30040:30000-30040/tcp -p 30000-30040:30000-30040/udp -p 10000:10000/udp -p 10000:10000/tcp
+

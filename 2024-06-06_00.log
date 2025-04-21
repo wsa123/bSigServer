@@ -1,0 +1,500 @@
+2024-06-06 10:39:03.325 D MediaServer[7972-MediaServer] System.cpp:122 startDaemon | 启动子进程:7980
+2024-06-06 10:39:03.326 I MediaServer[7980-MediaServer] System.cpp:154 systemSetup | core文件大小设置为:4294967295
+2024-06-06 10:39:03.329 I MediaServer[7980-MediaServer] System.cpp:163 systemSetup | 文件最大描述符个数设置为:524288
+2024-06-06 10:39:03.335 D MediaServer[7980-stamp thread] util.cpp:366 operator() | Stamp thread started!
+2024-06-06 10:39:03.339 I MediaServer[7980-MediaServer] EventPoller.cpp:461 EventPollerPool | 创建EventPoller个数:4
+2024-06-06 10:39:03.341 I MediaServer[7980-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:554
+2024-06-06 10:39:03.342 I MediaServer[7980-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:1935
+2024-06-06 10:39:03.342 I MediaServer[7980-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:18082
+2024-06-06 10:39:03.343 I MediaServer[7980-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:443
+2024-06-06 10:39:03.345 I MediaServer[7980-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:10000
+2024-06-06 10:39:03.347 I MediaServer[7980-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:10000
+2024-06-06 10:39:03.348 I MediaServer[7980-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:9000
+2024-06-06 10:39:03.349 I MediaServer[7980-MediaServer] main.cpp:361 start_main | 已启动http api 接口
+2024-06-06 10:39:03.349 I MediaServer[7980-MediaServer] main.cpp:363 start_main | 已启动http hook 接口
+2024-06-06 10:43:19.909 D MediaServer[7980-event poller 2] RtpSession.cpp:41 RtpSession | 1-29(192.168.50.156:62014) 
+2024-06-06 10:43:19.911 I MediaServer[7980-event poller 2] RtpProcess.cpp:253 operator() | 29B93493(192.168.50.156:62014) 允许RTP推流
+2024-06-06 10:43:19.958 I MediaServer[7980-event poller 2] GB28181Process.cpp:164 onRtpDecode | 29B93493 judged to be PS
+2024-06-06 10:43:21.211 I MediaServer[7980-event poller 2] Decoder.cpp:239 onTrack | got track: H264
+2024-06-06 10:43:21.211 I MediaServer[7980-event poller 2] Decoder.cpp:239 onTrack | got track: PCMA
+2024-06-06 10:43:21.211 I MediaServer[7980-event poller 2] Decoder.cpp:155 onStream | add track finished
+2024-06-06 10:43:21.272 D MediaServer[7980-event poller 2] MediaSink.cpp:136 emitAllTrackReady | all track ready use 61ms
+2024-06-06 10:43:21.273 I MediaServer[7980-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/29B93493
+2024-06-06 10:43:21.273 I MediaServer[7980-event poller 2] MultiMediaSourceMuxer.cpp:366 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/29B93493 , codec info: PCMA[8000/1/16] H264[2560/1440/25] 
+2024-06-06 10:43:21.273 I MediaServer[7980-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/29B93493
+2024-06-06 10:43:21.274 I MediaServer[7980-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/29B93493
+2024-06-06 10:43:21.274 I MediaServer[7980-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/29B93493
+2024-06-06 10:43:22.870 T MediaServer[7980-event poller 0] HttpSession.cpp:27 HttpSession | 2-32(127.0.0.1:51848) 
+2024-06-06 10:43:22.871 T MediaServer[7980-event poller 0] WebApi.cpp:1204 operator() | startSendRtp, pt 96 ps 1 audio 0
+2024-06-06 10:43:22.872 I MediaServer[7980-event poller 2] PSEncoder.cpp:28 PSEncoderImp | 0xf3ca3a20 29B93493
+2024-06-06 10:43:22.889 I MediaServer[7980-event poller 2] Rtsp.cpp:390 getPortPair | got port from pool:30000-30001
+2024-06-06 10:43:22.889 I MediaServer[7980-event poller 2] RtpSender.cpp:206 onConnect | 开始发送 rtp:47.94.146.117:50002, 是否为udp方式:1
+2024-06-06 10:43:22.890 D MediaServer[7980-event poller 2] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B93493&ssrc=0700003475&dst_url=47.94.146.117&dst_port=50002&is_udp=1
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : 0,
+   "local_port" : 30000
+}
+
+
+2024-06-06 10:43:25.316 I MediaServer[7980-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/29B93493
+2024-06-06 10:43:53.586 T MediaServer[7980-event poller 0] HttpSession.cpp:119 onError | 2-32(127.0.0.1:51848) session timeout
+2024-06-06 10:43:53.586 T MediaServer[7980-event poller 0] HttpSession.cpp:33 ~HttpSession | 2-32(127.0.0.1:51848) 
+2024-06-06 10:44:18.083 W MediaServer[7972-MediaServer] System.cpp:124 operator() | 收到主动退出信号,关闭父进程与子进程
+2024-06-06 10:44:18.083 I MediaServer[7980-MediaServer] main.cpp:368 operator() | SIGINT:exit
+2024-06-06 10:44:18.084 I MediaServer[7980-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:9000
+2024-06-06 10:44:18.084 I MediaServer[7980-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:10000
+2024-06-06 10:44:18.084 I MediaServer[7980-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:10000
+2024-06-06 10:44:18.085 W MediaServer[7980-MediaServer] RtpSession.cpp:62 onError | 1-29(192.168.50.156:62014) 29B93493 Server shutdown!
+2024-06-06 10:44:18.085 D MediaServer[7980-MediaServer] RtpSession.cpp:47 ~RtpSession | 1-29(192.168.50.156:62014) 
+2024-06-06 10:44:18.085 W MediaServer[7980-MediaServer] RtpProcess.cpp:54 ~RtpProcess | 29B93493(192.168.50.156:62014) RTP推流器(__defaultVhost__/rtp/29B93493)断开,耗时(s):58
+2024-06-06 10:44:18.084 I MediaServer[7972-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 10:44:18.135 I MediaServer[7980-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/29B93493
+2024-06-06 10:44:18.135 I MediaServer[7980-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/29B93493
+2024-06-06 10:44:18.136 I MediaServer[7980-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/29B93493
+2024-06-06 10:44:18.137 I MediaServer[7980-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/29B93493
+2024-06-06 10:44:18.138 I MediaServer[7980-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/29B93493
+2024-06-06 10:44:18.138 I MediaServer[7980-MediaServer] PSEncoder.cpp:32 ~PSEncoderImp | 0xf3ca3a20 29B93493
+2024-06-06 10:44:18.138 I MediaServer[7980-MediaServer] Rtsp.cpp:399 operator() | return port to pool:30000-30001
+2024-06-06 10:44:18.139 I MediaServer[7980-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:443
+2024-06-06 10:44:18.140 I MediaServer[7980-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:18082
+2024-06-06 10:44:18.140 I MediaServer[7980-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:1935
+2024-06-06 10:44:18.140 I MediaServer[7980-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:554
+2024-06-06 10:44:18.141 I MediaServer[7980-MediaServer] main.cpp:381 start_main | 程序退出中,请等待...
+2024-06-06 10:44:19.141 I MediaServer[7980-MediaServer] main.cpp:383 start_main | 程序退出完毕!
+2024-06-06 10:44:19.143 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3ca4928
+2024-06-06 10:44:19.144 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3ca4cc8
+2024-06-06 10:44:19.144 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3ca4ff8
+2024-06-06 10:44:19.145 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3ca5338
+2024-06-06 10:44:19.145 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x15d6248
+2024-06-06 10:44:19.146 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x15db830
+2024-06-06 10:44:19.147 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x15dba80
+2024-06-06 10:44:19.148 I MediaServer[7980-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x15e7a30
+2024-06-06 10:44:19.148 I MediaServer[7980-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 10:51:42.161 D MediaServer[23783-MediaServer] System.cpp:122 startDaemon | 启动子进程:23785
+2024-06-06 10:51:42.162 I MediaServer[23785-MediaServer] System.cpp:154 systemSetup | core文件大小设置为:4294967295
+2024-06-06 10:51:42.164 I MediaServer[23785-MediaServer] System.cpp:163 systemSetup | 文件最大描述符个数设置为:524288
+2024-06-06 10:51:42.167 D MediaServer[23785-stamp thread] util.cpp:366 operator() | Stamp thread started!
+2024-06-06 10:51:42.170 I MediaServer[23785-MediaServer] EventPoller.cpp:461 EventPollerPool | 创建EventPoller个数:4
+2024-06-06 10:51:42.171 I MediaServer[23785-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:554
+2024-06-06 10:51:42.172 I MediaServer[23785-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:1935
+2024-06-06 10:51:42.172 I MediaServer[23785-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:18082
+2024-06-06 10:51:42.173 I MediaServer[23785-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:443
+2024-06-06 10:51:42.175 I MediaServer[23785-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:10000
+2024-06-06 10:51:42.176 I MediaServer[23785-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:10000
+2024-06-06 10:51:42.177 I MediaServer[23785-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:9000
+2024-06-06 10:51:42.177 I MediaServer[23785-MediaServer] main.cpp:361 start_main | 已启动http api 接口
+2024-06-06 10:51:42.177 I MediaServer[23785-MediaServer] main.cpp:363 start_main | 已启动http hook 接口
+2024-06-06 10:52:07.462 D MediaServer[23785-event poller 3] RtpSession.cpp:41 RtpSession | 1-29(192.168.50.156:62016) 
+2024-06-06 10:52:07.464 I MediaServer[23785-event poller 3] RtpProcess.cpp:253 operator() | 29B93B01(192.168.50.156:62016) 允许RTP推流
+2024-06-06 10:52:07.465 I MediaServer[23785-event poller 3] GB28181Process.cpp:164 onRtpDecode | 29B93B01 judged to be PS
+2024-06-06 10:52:08.916 I MediaServer[23785-event poller 3] Decoder.cpp:239 onTrack | got track: H264
+2024-06-06 10:52:08.916 I MediaServer[23785-event poller 3] Decoder.cpp:239 onTrack | got track: PCMA
+2024-06-06 10:52:08.916 I MediaServer[23785-event poller 3] Decoder.cpp:155 onStream | add track finished
+2024-06-06 10:52:09.019 D MediaServer[23785-event poller 3] MediaSink.cpp:136 emitAllTrackReady | all track ready use 103ms
+2024-06-06 10:52:09.020 I MediaServer[23785-event poller 3] MediaSource.cpp:461 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:09.020 I MediaServer[23785-event poller 3] MultiMediaSourceMuxer.cpp:366 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/29B93B01 , codec info: PCMA[8000/1/16] H264[2560/1440/25] 
+2024-06-06 10:52:09.021 I MediaServer[23785-event poller 3] MediaSource.cpp:461 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:09.021 I MediaServer[23785-event poller 3] MediaSource.cpp:461 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:09.021 I MediaServer[23785-event poller 3] MediaSource.cpp:461 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:10.423 T MediaServer[23785-event poller 0] HttpSession.cpp:27 HttpSession | 2-31(127.0.0.1:53548) 
+2024-06-06 10:52:10.424 T MediaServer[23785-event poller 0] WebApi.cpp:1204 operator() | startSendRtp, pt 96 ps 1 audio 0
+2024-06-06 10:52:10.425 I MediaServer[23785-event poller 3] PSEncoder.cpp:28 PSEncoderImp | 0xf3ede538 29B93B01
+2024-06-06 10:52:10.428 I MediaServer[23785-event poller 3] Rtsp.cpp:390 getPortPair | got port from pool:30000-30001
+2024-06-06 10:52:10.429 I MediaServer[23785-event poller 3] RtpSender.cpp:206 onConnect | 开始发送 rtp:47.94.146.117:50094, 是否为udp方式:1
+2024-06-06 10:52:10.429 D MediaServer[23785-event poller 3] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B93B01&ssrc=0700005121&dst_url=47.94.146.117&dst_port=50094&is_udp=1
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : 0,
+   "local_port" : 30000
+}
+
+
+2024-06-06 10:52:13.030 I MediaServer[23785-event poller 3] MediaSource.cpp:461 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:38.817 W MediaServer[23783-MediaServer] System.cpp:124 operator() | 收到主动退出信号,关闭父进程与子进程
+2024-06-06 10:52:38.817 I MediaServer[23785-MediaServer] main.cpp:368 operator() | SIGINT:exit
+2024-06-06 10:52:38.817 I MediaServer[23783-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 10:52:38.817 I MediaServer[23785-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:9000
+2024-06-06 10:52:38.818 I MediaServer[23785-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:10000
+2024-06-06 10:52:38.818 I MediaServer[23785-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:10000
+2024-06-06 10:52:38.819 W MediaServer[23785-MediaServer] RtpSession.cpp:62 onError | 1-29(192.168.50.156:62016) 29B93B01 Server shutdown!
+2024-06-06 10:52:38.819 D MediaServer[23785-MediaServer] RtpSession.cpp:47 ~RtpSession | 1-29(192.168.50.156:62016) 
+2024-06-06 10:52:38.819 W MediaServer[23785-MediaServer] RtpProcess.cpp:54 ~RtpProcess | 29B93B01(192.168.50.156:62016) RTP推流器(__defaultVhost__/rtp/29B93B01)断开,耗时(s):31
+2024-06-06 10:52:38.869 I MediaServer[23785-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:38.870 I MediaServer[23785-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:38.872 I MediaServer[23785-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:38.872 I MediaServer[23785-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:38.875 I MediaServer[23785-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/29B93B01
+2024-06-06 10:52:38.875 I MediaServer[23785-MediaServer] PSEncoder.cpp:32 ~PSEncoderImp | 0xf3ede538 29B93B01
+2024-06-06 10:52:38.875 I MediaServer[23785-MediaServer] Rtsp.cpp:399 operator() | return port to pool:30000-30001
+2024-06-06 10:52:38.876 I MediaServer[23785-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:443
+2024-06-06 10:52:38.876 I MediaServer[23785-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:18082
+2024-06-06 10:52:38.876 T MediaServer[23785-MediaServer] HttpSession.cpp:119 onError | 2-31(127.0.0.1:53548) Server shutdown!
+2024-06-06 10:52:38.876 T MediaServer[23785-MediaServer] HttpSession.cpp:33 ~HttpSession | 2-31(127.0.0.1:53548) 
+2024-06-06 10:52:38.876 I MediaServer[23785-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:1935
+2024-06-06 10:52:38.877 I MediaServer[23785-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:554
+2024-06-06 10:52:38.877 I MediaServer[23785-MediaServer] main.cpp:381 start_main | 程序退出中,请等待...
+2024-06-06 10:52:39.877 I MediaServer[23785-MediaServer] main.cpp:383 start_main | 程序退出完毕!
+2024-06-06 10:52:39.878 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3b00428
+2024-06-06 10:52:39.879 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3b007c8
+2024-06-06 10:52:39.879 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3b00af8
+2024-06-06 10:52:39.879 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf3b00e38
+2024-06-06 10:52:39.880 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x2264218
+2024-06-06 10:52:39.880 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x2257db8
+2024-06-06 10:52:39.881 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x2257888
+2024-06-06 10:52:39.881 I MediaServer[23785-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x2257b78
+2024-06-06 10:52:39.882 I MediaServer[23785-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 10:58:48.450 D MediaServer[32601-MediaServer] System.cpp:122 startDaemon | 启动子进程:32603
+2024-06-06 10:58:48.451 I MediaServer[32603-MediaServer] System.cpp:154 systemSetup | core文件大小设置为:4294967295
+2024-06-06 10:58:48.453 I MediaServer[32603-MediaServer] System.cpp:163 systemSetup | 文件最大描述符个数设置为:524288
+2024-06-06 10:58:48.458 D MediaServer[32603-stamp thread] util.cpp:366 operator() | Stamp thread started!
+2024-06-06 10:58:48.459 I MediaServer[32603-MediaServer] EventPoller.cpp:461 EventPollerPool | 创建EventPoller个数:4
+2024-06-06 10:58:48.461 I MediaServer[32603-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:554
+2024-06-06 10:58:48.461 I MediaServer[32603-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:1935
+2024-06-06 10:58:48.462 I MediaServer[32603-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:18082
+2024-06-06 10:58:48.463 I MediaServer[32603-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:443
+2024-06-06 10:58:48.464 I MediaServer[32603-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:10000
+2024-06-06 10:58:48.466 I MediaServer[32603-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:10000
+2024-06-06 10:58:48.467 I MediaServer[32603-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:9000
+2024-06-06 10:58:48.467 I MediaServer[32603-MediaServer] main.cpp:361 start_main | 已启动http api 接口
+2024-06-06 10:58:48.467 I MediaServer[32603-MediaServer] main.cpp:363 start_main | 已启动http hook 接口
+2024-06-06 10:59:27.167 D MediaServer[32603-event poller 2] RtpSession.cpp:41 RtpSession | 1-20(192.168.50.156:62018) 
+2024-06-06 10:59:27.170 I MediaServer[32603-event poller 2] RtpProcess.cpp:253 operator() | 29B92C51(192.168.50.156:62018) 允许RTP推流
+2024-06-06 10:59:27.217 I MediaServer[32603-event poller 2] GB28181Process.cpp:164 onRtpDecode | 29B92C51 judged to be PS
+2024-06-06 10:59:28.720 I MediaServer[32603-event poller 2] Decoder.cpp:239 onTrack | got track: H264
+2024-06-06 10:59:28.720 I MediaServer[32603-event poller 2] Decoder.cpp:239 onTrack | got track: PCMA
+2024-06-06 10:59:28.720 I MediaServer[32603-event poller 2] Decoder.cpp:155 onStream | add track finished
+2024-06-06 10:59:28.825 D MediaServer[32603-event poller 2] MediaSink.cpp:136 emitAllTrackReady | all track ready use 105ms
+2024-06-06 10:59:28.826 I MediaServer[32603-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/29B92C51
+2024-06-06 10:59:28.826 I MediaServer[32603-event poller 2] MultiMediaSourceMuxer.cpp:366 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/29B92C51 , codec info: PCMA[8000/1/16] H264[2560/1440/25] 
+2024-06-06 10:59:28.827 I MediaServer[32603-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/29B92C51
+2024-06-06 10:59:28.827 I MediaServer[32603-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/29B92C51
+2024-06-06 10:59:28.827 I MediaServer[32603-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/29B92C51
+2024-06-06 10:59:30.131 T MediaServer[32603-event poller 0] HttpSession.cpp:27 HttpSession | 2-31(127.0.0.1:54964) 
+2024-06-06 10:59:30.132 T MediaServer[32603-event poller 0] WebApi.cpp:1204 operator() | startSendRtp, pt 96 ps 1 audio 0
+2024-06-06 10:59:30.132 I MediaServer[32603-event poller 2] PSEncoder.cpp:28 PSEncoderImp | 0xf3c960d8 29B92C51
+2024-06-06 10:59:30.200 D MediaServer[32603-event poller 2] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B92C51&ssrc=0700001361&dst_url=47.94.146.117&dst_port=50078&is_udp=0
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : -1,
+   "local_port" : 0,
+   "msg" : "connection refused"
+}
+
+
+2024-06-06 10:59:30.200 I MediaServer[32603-event poller 2] PSEncoder.cpp:32 ~PSEncoderImp | 0xf3c960d8 29B92C51
+2024-06-06 10:59:32.774 I MediaServer[32603-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/29B92C51
+2024-06-06 11:00:00.529 T MediaServer[32603-event poller 0] HttpSession.cpp:119 onError | 2-31(127.0.0.1:54964) session timeout
+2024-06-06 11:00:00.529 T MediaServer[32603-event poller 0] HttpSession.cpp:33 ~HttpSession | 2-31(127.0.0.1:54964) 
+2024-06-06 11:00:21.595 W MediaServer[32601-MediaServer] System.cpp:124 operator() | 收到主动退出信号,关闭父进程与子进程
+2024-06-06 11:00:21.595 I MediaServer[32603-MediaServer] main.cpp:368 operator() | SIGINT:exit
+2024-06-06 11:00:21.595 I MediaServer[32603-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:9000
+2024-06-06 11:00:21.595 I MediaServer[32601-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 11:00:21.596 I MediaServer[32603-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:10000
+2024-06-06 11:00:21.596 I MediaServer[32603-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:10000
+2024-06-06 11:00:21.597 W MediaServer[32603-MediaServer] RtpSession.cpp:62 onError | 1-20(192.168.50.156:62018) 29B92C51 Server shutdown!
+2024-06-06 11:00:21.597 D MediaServer[32603-MediaServer] RtpSession.cpp:47 ~RtpSession | 1-20(192.168.50.156:62018) 
+2024-06-06 11:00:21.597 W MediaServer[32603-MediaServer] RtpProcess.cpp:54 ~RtpProcess | 29B92C51(192.168.50.156:62018) RTP推流器(__defaultVhost__/rtp/29B92C51)断开,耗时(s):54
+2024-06-06 11:00:21.647 I MediaServer[32603-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/29B92C51
+2024-06-06 11:00:21.648 I MediaServer[32603-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/29B92C51
+2024-06-06 11:00:21.649 I MediaServer[32603-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/29B92C51
+2024-06-06 11:00:21.649 I MediaServer[32603-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/29B92C51
+2024-06-06 11:00:21.651 I MediaServer[32603-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/29B92C51
+2024-06-06 11:00:21.653 I MediaServer[32603-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:443
+2024-06-06 11:00:21.653 I MediaServer[32603-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:18082
+2024-06-06 11:00:21.653 I MediaServer[32603-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:1935
+2024-06-06 11:00:21.654 I MediaServer[32603-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:554
+2024-06-06 11:00:21.654 I MediaServer[32603-MediaServer] main.cpp:381 start_main | 程序退出中,请等待...
+2024-06-06 11:00:22.654 I MediaServer[32603-MediaServer] main.cpp:383 start_main | 程序退出完毕!
+2024-06-06 11:00:22.655 I MediaServer[32603-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x89d218
+2024-06-06 11:00:22.655 I MediaServer[32603-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x890888
+2024-06-06 11:00:22.656 I MediaServer[32603-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x890ae8
+2024-06-06 11:00:22.656 I MediaServer[32603-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x89c948
+2024-06-06 11:00:22.657 I MediaServer[32603-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 13:52:45.422 D MediaServer[24470-MediaServer] System.cpp:122 startDaemon | 启动子进程:24477
+2024-06-06 13:52:45.423 I MediaServer[24477-MediaServer] System.cpp:154 systemSetup | core文件大小设置为:4294967295
+2024-06-06 13:52:45.425 I MediaServer[24477-MediaServer] System.cpp:163 systemSetup | 文件最大描述符个数设置为:524288
+2024-06-06 13:52:45.429 D MediaServer[24477-stamp thread] util.cpp:366 operator() | Stamp thread started!
+2024-06-06 13:52:45.436 I MediaServer[24477-MediaServer] EventPoller.cpp:461 EventPollerPool | 创建EventPoller个数:4
+2024-06-06 13:52:45.438 I MediaServer[24477-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:554
+2024-06-06 13:52:45.439 I MediaServer[24477-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:1935
+2024-06-06 13:52:45.440 I MediaServer[24477-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:18082
+2024-06-06 13:52:45.440 I MediaServer[24477-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:443
+2024-06-06 13:52:45.442 I MediaServer[24477-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:10000
+2024-06-06 13:52:45.444 I MediaServer[24477-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:10000
+2024-06-06 13:52:45.446 I MediaServer[24477-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:9000
+2024-06-06 13:52:45.446 I MediaServer[24477-MediaServer] main.cpp:361 start_main | 已启动http api 接口
+2024-06-06 13:52:45.446 I MediaServer[24477-MediaServer] main.cpp:363 start_main | 已启动http hook 接口
+2024-06-06 14:00:19.379 D MediaServer[24477-event poller 2] RtpSession.cpp:41 RtpSession | 1-29(192.168.50.156:62020) 
+2024-06-06 14:00:19.381 I MediaServer[24477-event poller 2] RtpProcess.cpp:253 operator() | 29B94DB3(192.168.50.156:62020) 允许RTP推流
+2024-06-06 14:00:19.429 I MediaServer[24477-event poller 2] GB28181Process.cpp:164 onRtpDecode | 29B94DB3 judged to be PS
+2024-06-06 14:00:21.207 I MediaServer[24477-event poller 2] Decoder.cpp:239 onTrack | got track: H264
+2024-06-06 14:00:21.207 I MediaServer[24477-event poller 2] Decoder.cpp:239 onTrack | got track: PCMA
+2024-06-06 14:00:21.207 I MediaServer[24477-event poller 2] Decoder.cpp:155 onStream | add track finished
+2024-06-06 14:00:21.431 D MediaServer[24477-event poller 2] MediaSink.cpp:136 emitAllTrackReady | all track ready use 224ms
+2024-06-06 14:00:21.432 I MediaServer[24477-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:00:21.432 I MediaServer[24477-event poller 2] MultiMediaSourceMuxer.cpp:366 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/29B94DB3 , codec info: PCMA[8000/1/16] H264[704/576/10] 
+2024-06-06 14:00:21.433 I MediaServer[24477-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:00:21.433 I MediaServer[24477-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:00:21.433 I MediaServer[24477-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:00:22.334 T MediaServer[24477-event poller 0] HttpSession.cpp:27 HttpSession | 2-31(127.0.0.1:60238) 
+2024-06-06 14:00:22.335 T MediaServer[24477-event poller 0] WebApi.cpp:1204 operator() | startSendRtp, pt 96 ps 1 audio 0
+2024-06-06 14:00:22.336 I MediaServer[24477-event poller 2] PSEncoder.cpp:28 PSEncoderImp | 0xf46fb638 29B94DB3
+2024-06-06 14:00:22.384 D MediaServer[24477-event poller 2] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B94DB3&ssrc=0700009907&dst_url=47.94.146.117&dst_port=50160&is_udp=0
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : -1,
+   "local_port" : 0,
+   "msg" : "connection refused"
+}
+
+
+2024-06-06 14:00:22.384 I MediaServer[24477-event poller 2] PSEncoder.cpp:32 ~PSEncoderImp | 0xf46fb638 29B94DB3
+2024-06-06 14:00:26.534 I MediaServer[24477-event poller 2] MediaSource.cpp:461 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:00:53.896 T MediaServer[24477-event poller 0] HttpSession.cpp:119 onError | 2-31(127.0.0.1:60238) session timeout
+2024-06-06 14:00:53.896 T MediaServer[24477-event poller 0] HttpSession.cpp:33 ~HttpSession | 2-31(127.0.0.1:60238) 
+2024-06-06 14:01:24.695 W MediaServer[24470-MediaServer] System.cpp:124 operator() | 收到主动退出信号,关闭父进程与子进程
+2024-06-06 14:01:24.695 I MediaServer[24470-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 14:01:24.695 I MediaServer[24477-MediaServer] main.cpp:368 operator() | SIGINT:exit
+2024-06-06 14:01:24.695 I MediaServer[24477-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:9000
+2024-06-06 14:01:24.695 I MediaServer[24477-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:10000
+2024-06-06 14:01:24.695 I MediaServer[24477-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:10000
+2024-06-06 14:01:24.696 W MediaServer[24477-MediaServer] RtpSession.cpp:62 onError | 1-29(192.168.50.156:62020) 29B94DB3 Server shutdown!
+2024-06-06 14:01:24.696 D MediaServer[24477-MediaServer] RtpSession.cpp:47 ~RtpSession | 1-29(192.168.50.156:62020) 
+2024-06-06 14:01:24.696 W MediaServer[24477-MediaServer] RtpProcess.cpp:54 ~RtpProcess | 29B94DB3(192.168.50.156:62020) RTP推流器(__defaultVhost__/rtp/29B94DB3)断开,耗时(s):65
+2024-06-06 14:01:24.715 I MediaServer[24477-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:01:24.716 I MediaServer[24477-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:01:24.716 I MediaServer[24477-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:01:24.717 I MediaServer[24477-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:01:24.717 I MediaServer[24477-MediaServer] MediaSource.cpp:461 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/29B94DB3
+2024-06-06 14:01:24.717 I MediaServer[24477-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:443
+2024-06-06 14:01:24.718 I MediaServer[24477-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:18082
+2024-06-06 14:01:24.718 I MediaServer[24477-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:1935
+2024-06-06 14:01:24.718 I MediaServer[24477-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:554
+2024-06-06 14:01:24.719 I MediaServer[24477-MediaServer] main.cpp:381 start_main | 程序退出中,请等待...
+2024-06-06 14:01:25.719 I MediaServer[24477-MediaServer] main.cpp:383 start_main | 程序退出完毕!
+2024-06-06 14:01:25.720 I MediaServer[24477-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x1a5e218
+2024-06-06 14:01:25.721 I MediaServer[24477-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x1a51db8
+2024-06-06 14:01:25.722 I MediaServer[24477-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x1a51888
+2024-06-06 14:01:25.723 I MediaServer[24477-MediaServer] EventPoller.cpp:97 ~EventPoller | 0x1a51b78
+2024-06-06 14:01:25.724 I MediaServer[24477-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 14:01:41.027 D MediaServer[3009-MediaServer] System.cpp:122 startDaemon | 启动子进程:3012
+2024-06-06 14:01:41.028 I MediaServer[3012-MediaServer] System.cpp:154 systemSetup | core文件大小设置为:4294967295
+2024-06-06 14:01:41.030 I MediaServer[3012-MediaServer] System.cpp:163 systemSetup | 文件最大描述符个数设置为:524288
+2024-06-06 14:01:41.034 D MediaServer[3012-stamp thread] util.cpp:366 operator() | Stamp thread started!
+2024-06-06 14:01:41.037 I MediaServer[3012-MediaServer] EventPoller.cpp:461 EventPollerPool | 创建EventPoller个数:4
+2024-06-06 14:01:41.039 I MediaServer[3012-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:554
+2024-06-06 14:01:41.039 I MediaServer[3012-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:1935
+2024-06-06 14:01:41.040 I MediaServer[3012-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:18082
+2024-06-06 14:01:41.041 I MediaServer[3012-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:443
+2024-06-06 14:01:41.042 I MediaServer[3012-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:10000
+2024-06-06 14:01:41.044 I MediaServer[3012-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:10000
+2024-06-06 14:01:41.045 I MediaServer[3012-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:9000
+2024-06-06 14:01:41.046 I MediaServer[3012-MediaServer] main.cpp:361 start_main | 已启动http api 接口
+2024-06-06 14:01:41.046 I MediaServer[3012-MediaServer] main.cpp:363 start_main | 已启动http hook 接口
+2024-06-06 14:03:06.853 W MediaServer[3009-MediaServer] System.cpp:124 operator() | 收到主动退出信号,关闭父进程与子进程
+2024-06-06 14:03:06.853 I MediaServer[3012-MediaServer] main.cpp:368 operator() | SIGINT:exit
+2024-06-06 14:03:06.854 I MediaServer[3009-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 14:03:06.853 I MediaServer[3012-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:9000
+2024-06-06 14:03:06.853 I MediaServer[3012-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:10000
+2024-06-06 14:03:06.854 I MediaServer[3012-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:10000
+2024-06-06 14:03:06.854 I MediaServer[3012-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:443
+2024-06-06 14:03:06.854 I MediaServer[3012-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:18082
+2024-06-06 14:03:06.854 I MediaServer[3012-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:1935
+2024-06-06 14:03:06.854 I MediaServer[3012-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:554
+2024-06-06 14:03:06.855 I MediaServer[3012-MediaServer] main.cpp:381 start_main | 程序退出中,请等待...
+2024-06-06 14:03:07.855 I MediaServer[3012-MediaServer] main.cpp:383 start_main | 程序退出完毕!
+2024-06-06 14:03:07.856 I MediaServer[3012-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xc70218
+2024-06-06 14:03:07.856 I MediaServer[3012-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xc63db8
+2024-06-06 14:03:07.857 I MediaServer[3012-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xc63888
+2024-06-06 14:03:07.857 I MediaServer[3012-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xc63b78
+2024-06-06 14:03:07.858 I MediaServer[3012-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 14:04:34.419 D MediaServer[6487-MediaServer] System.cpp:122 startDaemon | 启动子进程:6489
+2024-06-06 14:04:34.420 I MediaServer[6489-MediaServer] System.cpp:154 systemSetup | core文件大小设置为:4294967295
+2024-06-06 14:04:34.422 I MediaServer[6489-MediaServer] System.cpp:163 systemSetup | 文件最大描述符个数设置为:524288
+2024-06-06 14:04:34.426 D MediaServer[6489-stamp thread] util.cpp:366 operator() | Stamp thread started!
+2024-06-06 14:04:34.428 I MediaServer[6489-MediaServer] EventPoller.cpp:461 EventPollerPool | 创建EventPoller个数:4
+2024-06-06 14:04:34.430 I MediaServer[6489-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:554
+2024-06-06 14:04:34.431 I MediaServer[6489-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:1935
+2024-06-06 14:04:34.432 I MediaServer[6489-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:18082
+2024-06-06 14:04:34.432 I MediaServer[6489-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:443
+2024-06-06 14:04:34.434 I MediaServer[6489-MediaServer] TcpServer.cpp:199 start_l | TCP Server listening on [::]:10000
+2024-06-06 14:04:34.436 I MediaServer[6489-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:10000
+2024-06-06 14:04:34.437 I MediaServer[6489-MediaServer] UdpServer.cpp:104 start_l | UDP Server bind to [::]:9000
+2024-06-06 14:04:34.438 I MediaServer[6489-MediaServer] main.cpp:361 start_main | 已启动http api 接口
+2024-06-06 14:04:34.438 I MediaServer[6489-MediaServer] main.cpp:363 start_main | 已启动http hook 接口
+2024-06-06 14:06:38.914 T MediaServer[6489-event poller 0] HttpSession.cpp:27 HttpSession | 1-29(127.0.0.1:60650) 
+2024-06-06 14:06:38.915 D MediaServer[6489-event poller 0] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/stopSendRtp?vhost=__defaultVhost__&app=rtp&stream=5F5E101&ssrc=0100000001
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : -500,
+   "msg" : "can not find the stream"
+}
+
+
+2024-06-06 14:06:38.959 D MediaServer[6489-event poller 1] RtpSession.cpp:41 RtpSession | 2-30(192.168.50.156:62022) 
+2024-06-06 14:06:38.961 I MediaServer[6489-event poller 1] RtpProcess.cpp:253 operator() | 29B944A8(192.168.50.156:62022) 允许RTP推流
+2024-06-06 14:06:39.010 I MediaServer[6489-event poller 1] GB28181Process.cpp:164 onRtpDecode | 29B944A8 judged to be PS
+2024-06-06 14:06:40.988 I MediaServer[6489-event poller 1] Decoder.cpp:239 onTrack | got track: H264
+2024-06-06 14:06:40.988 I MediaServer[6489-event poller 1] Decoder.cpp:239 onTrack | got track: PCMA
+2024-06-06 14:06:40.988 I MediaServer[6489-event poller 1] Decoder.cpp:155 onStream | add track finished
+2024-06-06 14:06:41.262 D MediaServer[6489-event poller 1] MediaSink.cpp:136 emitAllTrackReady | all track ready use 274ms
+2024-06-06 14:06:41.262 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:06:41.262 I MediaServer[6489-event poller 1] MultiMediaSourceMuxer.cpp:366 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/29B944A8 , codec info: PCMA[8000/1/16] H264[704/576/10] 
+2024-06-06 14:06:41.263 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:06:41.263 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:06:41.263 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:06:41.921 T MediaServer[6489-event poller 0] WebApi.cpp:1204 operator() | startSendRtp, pt 96 ps 1 audio 0
+2024-06-06 14:06:41.922 I MediaServer[6489-event poller 1] PSEncoder.cpp:28 PSEncoderImp | 0xf4f32120 29B944A8
+2024-06-06 14:06:41.927 I MediaServer[6489-event poller 1] Rtsp.cpp:390 getPortPair | got port from pool:30000-30001
+2024-06-06 14:06:41.927 I MediaServer[6489-event poller 1] RtpSender.cpp:206 onConnect | 开始发送 rtp:47.94.146.117:50078, 是否为udp方式:1
+2024-06-06 14:06:41.927 D MediaServer[6489-event poller 1] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B944A8&ssrc=0700007592&dst_url=47.94.146.117&dst_port=50078&is_udp=1
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : 0,
+   "local_port" : 30000
+}
+
+
+2024-06-06 14:06:46.314 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:07:12.574 T MediaServer[6489-event poller 0] HttpSession.cpp:119 onError | 1-29(127.0.0.1:60650) session timeout
+2024-06-06 14:07:12.574 T MediaServer[6489-event poller 0] HttpSession.cpp:33 ~HttpSession | 1-29(127.0.0.1:60650) 
+2024-06-06 14:07:49.261 T MediaServer[6489-event poller 0] HttpSession.cpp:27 HttpSession | 3-31(127.0.0.1:60722) 
+2024-06-06 14:07:49.261 D MediaServer[6489-event poller 0] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/stopSendRtp?vhost=__defaultVhost__&app=rtp&stream=5F5E101
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : -500,
+   "msg" : "can not find the stream"
+}
+
+
+2024-06-06 14:07:49.305 W MediaServer[6489-event poller 1] RtpSender.cpp:286 onErr | send rtp connection lost: connection refused
+2024-06-06 14:07:49.305 W MediaServer[6489-event poller 1] MultiMediaSourceMuxer.cpp:263 operator() | stream:rtp://__defaultVhost__/rtp/29B944A8 stop send rtp:0700007592, reason:connection refused
+2024-06-06 14:07:49.305 I MediaServer[6489-event poller 1] PSEncoder.cpp:32 ~PSEncoderImp | 0xf4f32120 29B944A8
+2024-06-06 14:07:49.305 I MediaServer[6489-event poller 1] Rtsp.cpp:399 operator() | return port to pool:30000-30001
+2024-06-06 14:08:00.147 D MediaServer[6489-event poller 1] RtpSession.cpp:41 RtpSession | 4-44(192.168.50.156:62024) 
+2024-06-06 14:08:00.149 I MediaServer[6489-event poller 1] RtpProcess.cpp:253 operator() | 65541232(192.168.50.156:62024) 允许RTP推流
+2024-06-06 14:08:00.175 I MediaServer[6489-event poller 1] GB28181Process.cpp:164 onRtpDecode | 65541232 judged to be PS
+2024-06-06 14:08:00.175 I MediaServer[6489-event poller 1] Decoder.cpp:239 onTrack | got track: H264
+2024-06-06 14:08:00.175 I MediaServer[6489-event poller 1] Decoder.cpp:239 onTrack | got track: PCMA
+2024-06-06 14:08:00.175 I MediaServer[6489-event poller 1] Decoder.cpp:155 onStream | add track finished
+2024-06-06 14:08:00.590 D MediaServer[6489-event poller 1] MediaSink.cpp:136 emitAllTrackReady | all track ready use 415ms
+2024-06-06 14:08:00.591 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/65541232
+2024-06-06 14:08:00.591 I MediaServer[6489-event poller 1] MultiMediaSourceMuxer.cpp:366 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/65541232 , codec info: PCMA[8000/1/16] H264[2560/1440/25] 
+2024-06-06 14:08:00.591 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/65541232
+2024-06-06 14:08:00.591 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/65541232
+2024-06-06 14:08:00.591 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/65541232
+2024-06-06 14:08:03.048 T MediaServer[6489-event poller 0] WebApi.cpp:1204 operator() | startSendRtp, pt 96 ps 1 audio 0
+2024-06-06 14:08:03.050 I MediaServer[6489-event poller 1] PSEncoder.cpp:28 PSEncoderImp | 0xf15fa560 65541232
+2024-06-06 14:08:03.051 I MediaServer[6489-event poller 1] Rtsp.cpp:390 getPortPair | got port from pool:30002-30003
+2024-06-06 14:08:03.055 I MediaServer[6489-event poller 1] RtpSender.cpp:206 onConnect | 开始发送 rtp:47.94.146.117:50262, 是否为udp方式:1
+2024-06-06 14:08:03.055 D MediaServer[6489-event poller 1] WebApi.cpp:249 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=65541232&ssrc=1700008498&dst_url=47.94.146.117&dst_port=50262&is_udp=1
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+   "code" : 0,
+   "local_port" : 30002
+}
+
+
+2024-06-06 14:08:04.568 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/65541232
+2024-06-06 14:08:33.877 W MediaServer[6489-event poller 1] RtpSender.cpp:286 onErr | send rtp connection lost: connection refused
+2024-06-06 14:08:33.877 W MediaServer[6489-event poller 1] MultiMediaSourceMuxer.cpp:263 operator() | stream:rtp://__defaultVhost__/rtp/65541232 stop send rtp:1700008498, reason:connection refused
+2024-06-06 14:08:33.877 I MediaServer[6489-event poller 1] PSEncoder.cpp:32 ~PSEncoderImp | 0xf15fa560 65541232
+2024-06-06 14:08:33.877 I MediaServer[6489-event poller 1] Rtsp.cpp:399 operator() | return port to pool:30002-30003
+2024-06-06 14:08:34.647 T MediaServer[6489-event poller 0] HttpSession.cpp:119 onError | 3-31(127.0.0.1:60722) session timeout
+2024-06-06 14:08:34.647 T MediaServer[6489-event poller 0] HttpSession.cpp:33 ~HttpSession | 3-31(127.0.0.1:60722) 
+2024-06-06 14:17:20.999 W MediaServer[6489-event poller 1] RtpSelector.cpp:112 onManager | RtpProcess timeout:65541232
+2024-06-06 14:17:20.999 W MediaServer[6489-event poller 1] RtpSelector.cpp:112 onManager | RtpProcess timeout:29B944A8
+2024-06-06 14:17:21.174 W MediaServer[6489-event poller 1] RtpSession.cpp:62 onError | 4-44(192.168.50.156:62024) 65541232 receive rtp timeout
+2024-06-06 14:17:21.174 W MediaServer[6489-event poller 1] RtpSession.cpp:62 onError | 2-30(192.168.50.156:62022) 29B944A8 receive rtp timeout
+2024-06-06 14:17:21.174 D MediaServer[6489-event poller 1] RtpSession.cpp:47 ~RtpSession | 4-44(192.168.50.156:62024) 
+2024-06-06 14:17:21.174 W MediaServer[6489-event poller 1] RtpProcess.cpp:54 ~RtpProcess | 65541232(192.168.50.156:62024) RTP推流器(__defaultVhost__/rtp/65541232)断开,耗时(s):545
+2024-06-06 14:17:21.225 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/65541232
+2024-06-06 14:17:21.225 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/65541232
+2024-06-06 14:17:21.227 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/65541232
+2024-06-06 14:17:21.228 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/65541232
+2024-06-06 14:17:21.228 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/65541232
+2024-06-06 14:17:21.228 D MediaServer[6489-event poller 1] RtpSession.cpp:47 ~RtpSession | 2-30(192.168.50.156:62022) 
+2024-06-06 14:17:21.228 W MediaServer[6489-event poller 1] RtpProcess.cpp:54 ~RtpProcess | 29B944A8(192.168.50.156:62022) RTP推流器(__defaultVhost__/rtp/29B944A8)断开,耗时(s):626
+2024-06-06 14:17:21.247 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:17:21.248 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:17:21.249 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:17:21.250 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:17:21.250 I MediaServer[6489-event poller 1] MediaSource.cpp:461 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/29B944A8
+2024-06-06 14:35:24.251 W MediaServer[6487-MediaServer] System.cpp:124 operator() | 收到主动退出信号,关闭父进程与子进程
+2024-06-06 14:35:24.252 I MediaServer[6487-MediaServer] logger.cpp:86 ~Logger | 
+2024-06-06 14:35:24.251 I MediaServer[6489-MediaServer] main.cpp:368 operator() | SIGINT:exit
+2024-06-06 14:35:24.251 I MediaServer[6489-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:9000
+2024-06-06 14:35:24.251 I MediaServer[6489-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:10000
+2024-06-06 14:35:24.251 I MediaServer[6489-MediaServer] UdpServer.cpp:55 ~UdpServer | close udp server [::]:10000
+2024-06-06 14:35:24.252 I MediaServer[6489-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:443
+2024-06-06 14:35:24.252 I MediaServer[6489-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:18082
+2024-06-06 14:35:24.252 I MediaServer[6489-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:1935
+2024-06-06 14:35:24.253 I MediaServer[6489-MediaServer] TcpServer.cpp:40 ~TcpServer | close tcp server [::]:554
+2024-06-06 14:35:24.253 I MediaServer[6489-MediaServer] main.cpp:381 start_main | 程序退出中,请等待...
+2024-06-06 14:35:25.253 I MediaServer[6489-MediaServer] main.cpp:383 start_main | 程序退出完毕!
+2024-06-06 14:35:25.255 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf4ff0fa8
+2024-06-06 14:35:25.255 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf4ff1340
+2024-06-06 14:35:25.256 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf4ff1680
+2024-06-06 14:35:25.256 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xf4ff19d0
+2024-06-06 14:35:25.256 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xa49218
+2024-06-06 14:35:25.257 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xa3cdb8
+2024-06-06 14:35:25.257 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xa3c888
+2024-06-06 14:35:25.258 I MediaServer[6489-MediaServer] EventPoller.cpp:97 ~EventPoller | 0xa48948
+2024-06-06 14:35:25.258 I MediaServer[6489-MediaServer] logger.cpp:86 ~Logger | 

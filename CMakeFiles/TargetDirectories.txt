@@ -1,0 +1,3 @@
+/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/bSigServer.dir
+/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/edit_cache.dir
+/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/rebuild_cache.dir

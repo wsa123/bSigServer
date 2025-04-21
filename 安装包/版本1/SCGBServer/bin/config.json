@@ -1,0 +1,103 @@
+{
+	"logging":{
+		"?enable":" 日志配置, 取值true/false，一般不需要改 ",
+		"enable":"true",
+		"?maxSize":" 日志存储最大字节数（单位M） ",
+		"maxSize":"1",
+		"?maxRotated":" 日志存储最大文件个数 ",
+		"maxRotated":"10",
+		"?level":" 日志记录等级，共5个等级：0:TRACE，1:DEBUG，2:INFO，3:WARN，4:ERROR, 5:CRITICAL, 6:OFF默认 1 ",
+		"level":"1"
+	},
+	
+	"spring":{
+		"?explain":" mysql的URL和用户名，密码 ",
+		"url":"jdbc:mysql://127.0.0.1:3306/true",
+		"username":"root",
+		"password":"root"
+	},
+
+	"server":{
+		"?port":" [可选] 监听的HTTP端口, 网页和接口调用都是这个端口 ",
+		"port":"18080"
+	},
+		
+	"cascade":{
+		"?":" 级联信息 ",
+		
+		"?agreement":" [可选]信令传输协议。 TCP/UDP， 不填默认UDP ",
+		"agreement":"UDP",
+		
+		"?ip":" [必须修改] 级联平台的IP ",
+		"ip":"192.168.50.241",
+		
+		"?domain":" [必须修改] 根据国标6.1.2中规定，domain宜采用ID统一编码的前十位编码。国标附录D中定义前8位为中心编码（由省级、市级、区级、基层编号组成，参照GB/T 2260-2007） ",
+		"domain":"3407000000",
+		
+		"?id":" [必须修改] 级联平台分配的ID ",
+		"id":"35070000002000000001",
+	        "username":"admin",	
+		"?port":" [必须修改] 28181服务监听的端口 ",
+		"port":"5065",
+		
+		"?password":" [必须修改] 默认设备认证密码，后续扩展使用设备单独密码, 移除密码将不进行校验 ",
+		"password":"zx123456",
+		
+		"?register-time-interval":" [可选]  国标级联注册失败，再次发起注册的时间间隔。最小60秒， 默认60秒 ",
+		"register-time-interval":"60"
+	},
+	
+	"sip":{
+		"?agreement":" [可选]信令传输协议。 TCP/UDP， 不填默认UDP ",
+		"agreement":"UDP",
+	
+		"?monitor-ip":" [必须修改]  本机的IP, 必须是网卡上的IP，用于sip下协议栈监听ip，如果监听所有设置为0.0.0.0 ",
+		"monitor-ip":"192.168.50.103",
+		
+		"?ip":" [必须修改] 本机的IP ",
+		"ip":"192.168.50.103",
+		
+		"?port":" [必须修改] 28181服务监听的端口 ",
+		"port":"5065",
+		"local_num":"67223002001310000002",
+		"?domain":" [必须修改] 根据国标6.1.2中规定，domain宜采用ID统一编码的前十位编码。国标附录D中定义前8位为中心编码（由省级、市级、区级、基层编号组成，参照GB/T 2260-2007） ",
+		"domain":"3407000000",
+		
+		"?id":" [必须修改] ",
+		"id":"34070000002000000001",
+		
+		"?password":" [必须修改] 默认设备认证密码，后续扩展使用设备单独密码, 移除密码将不进行校验 ",
+		"password":"zx123456",
+		
+		"?keepalive-timeout":" [可选] 心跳超时时间， 建议设置为心跳周期的三倍 ",
+		"keepalive-timeout":"180",
+		"?ptz-speed":" [可选] 云台控制速度 ",
+		"ptz-speed":"50",
+		"?keepalliveToOnline": " [可选] 收到心跳后自动上线， 重启服务后会将所有设备置为离线，默认false，等待注册后上线。设置为true则收到心跳设置为上线。 ",
+		"keepalliveToOnline": "false",
+		"?alarm":" 是否存储alarm信息 ",
+		"alarm":"false"
+	},
+
+	"zlm":{
+	
+		"?id":" zlm 默认服务器配置 ",
+		"id":"FQ3TF8yT83wh5Wvz",
+		"?ip":" [必须修改] zlm服务器的内网IP ",
+		"ip":"192.168.50.103",
+		"?http-port":" [必须修改] zlm服务器的http.port ",
+		"http-port":"801",
+		"?secret":" [可选] zlm服务器的hook.admin_params ",
+		"secret":"035c73f7-bb6b-4889-a715-d9eb2d1925cc",
+
+		"?rtp-enable":" [可选] 是否启用多端口模式, 开启后会在portRange范围内选择端口用于媒体流传输 ",
+		"rtp-enable":"true",
+		"?rtp-port-range":" [可选] 端口范围,在此范围内选择端口用于媒体流传输, 必须提前在zlm上配置该属性，不然自动配置此属性可能不成功 ",
+		"rtp-port-range":"30000,30500", 
+		"?rtp-send-port-range":" [可选] 端口范围,国标级联在此范围内选择端口发送媒体流 ",
+		"rtp-send-port-range":"30000,30500", 
+		"?record-assist-port":" 录像辅助服务， 部署此服务可以实现zlm录像的管理与下载， 0 表示不使用 ",
+		"record-assist-port":"18081"
+	}
+
+}
