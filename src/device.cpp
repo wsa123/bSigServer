@@ -536,7 +536,7 @@ int Device::request_invite(const char *device, const char *userIp, int userPort,
              device, basicData::comMap["sip-ip"].c_str(), basicData::comMap["sip-ip"].c_str(), RTPPORT, ssrc.c_str());
     osip_message_set_body(inv_msg, sdp, strlen(sdp));
     /*********************大华nvr修改**************************** */
-    // 该处代码临时修改，暂未进行测试，后期进行调试确认是否修改正确
+    // 该处代码临时修改，已验证是正确的
     sprintf(contact, "sip:%s@%s:%d", device, basicData::comMap["sip-ip"].c_str(), basicData::comMap["sip-port"].c_str());
     osip_message_set_contact(inv_msg, contact);
     /******************************************************************************** */
@@ -1303,6 +1303,7 @@ void Device::message_invite_deal(shared_ptr<eXosip_event_t> evtp)
     if (log_write)
     {
     spdlog::info("Message Invite Deal!");
+     sip_print(evtp);
     }
     osip_body_t *sdp_body = nullptr;
     osip_message_get_body(evtp->request, 0, &sdp_body);
@@ -1709,9 +1710,12 @@ void Device::process_request()
 
                 osip_message_get_www_authenticate(evt->response, 0, &www_authenticate_header);
 
-                if (eXosip_add_authentication_info(sip_context, "admin" /*basicData::comMap["sip-id"].c_str()*/,
-                                                   basicData::comMap["cascade-id"].c_str(), basicData::comMap["sip-password"].c_str(),
-                                                   "MD5", www_authenticate_header->realm))
+                // if (eXosip_add_authentication_info(sip_context, basicData::comMap["cascade-username"].c_str(),
+                //                                    basicData::comMap["cascade-id"].c_str(), basicData::comMap["sip-password"].c_str(),
+                //                                    "MD5", www_authenticate_header->realm))
+                  if (eXosip_add_authentication_info(sip_context, basicData::comMap["sip-id"].c_str(), basicData::comMap["cascade-username"].c_str(),
+                                                   basicData::comMap["cascade-password"].c_str(),
+                                                   "MD5", www_authenticate_header->realm))                                  
                 {
                     if (log_write)
                     {
@@ -1929,6 +1933,11 @@ void Device::send_bye_toIPC(shared_ptr<eXosip_event_t> evt)
 {
     char *toUrl;
     char *id;
+     if (log_write)
+        {
+          spdlog::info("send_bye_toIPC!");
+            sip_print(evt);
+        }
     osip_to_t *toHead = osip_message_get_to(evt->request);
     if (toHead != nullptr && toHead->url != nullptr)
     {
@@ -2301,6 +2310,9 @@ void Device::process_devicecontrol_control(string sn, pugi::xml_node root_node)
     if (log_write)
     {
     spdlog::info("Device Control!");
+     for (auto child : root_node.children()) {
+        spdlog::debug("Node: {} = {}", child.name(), child.child_value());
+    }
     }
     auto deviceID = root_node.child("DeviceID");
     auto PTZCmd = root_node.child("PTZCmd");

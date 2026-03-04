@@ -94,6 +94,7 @@ bool File_basic::parse(const std::string &text)
     basicData::comMap["cascade-port"] = caPort->valuestring;
     basicData::comMap["cascade-domain"] = caDomain->valuestring;
     basicData::comMap["cascade-id"] = caId->valuestring;
+     basicData::comMap["cascade-username"] = "admin";
     basicData::comMap["cascade-password"] = caPassword->valuestring;
     if(caRegisterTimeInterval != NULL)
     {

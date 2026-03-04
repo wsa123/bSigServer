@@ -1,0 +1,4257 @@
+[2025-07-29 10:34:29.144] [info] bSS Start begin.
+[2025-07-29 10:34:29.145] [info] UDP:192.168.2.241:5065:5065
+[2025-07-29 10:34:29.145] [info] UDP !
+[2025-07-29 10:34:29.147] [info] bSS Start Success.
+[2025-07-29 10:34:29.147] [info] cascade-register-time-interval : 360000
+[2025-07-29 10:34:29.152] [debug] 
+printÊ≥®ÂÜåÊ∂àÊÅØ‰Ωì:
+  REGISTER sip:35070000002000000001@192.168.2.241:5065 SIP/2.0
+Via: SIP/2.0/UDP 999.999.999.999:99999;rport;branch=z9hG4bK549018858
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=957395486
+To: <sip:34070000002000000001@192.168.2.101:5065>
+Call-ID: 667277530
+CSeq: 1 REGISTER
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Expires: 360000
+Content-Length: 0
+
+
+
+[2025-07-29 10:34:29.291] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:29.291] [debug] sip_print request start, request type=1
+REGISTER sip:35070000002000000001@192.168.2.241:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK549018858
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=957395486
+To: <sip:34070000002000000001@192.168.2.101:5065>
+Call-ID: 667277530
+CSeq: 1 REGISTER
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Expires: 360000
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:34:29.291] [debug] sip_print response start, response type=1
+SIP/2.0 401 Unauthorized
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK549018858;received=192.168.2.101
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=957395486
+To: <sip:34070000002000000001@192.168.2.101:5065>
+Call-ID: 667277530
+CSeq: 1 REGISTER
+WWW-Authenticate: Digest realm="3507000000", nonce="e8d81c33f41e0d6b513773fde5fd8852", algorithm=MD5, qop="auth"
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:34:29.291] [info] got response 401 !
+[2025-07-29 10:34:29.292] [debug] 
+print response start
+type=1
+SIP/2.0 401 Unauthorized
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK549018858;received=192.168.2.101
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=957395486
+To: <sip:34070000002000000001@192.168.2.101:5065>
+Call-ID: 667277530
+CSeq: 1 REGISTER
+WWW-Authenticate: Digest realm="3507000000", nonce="e8d81c33f41e0d6b513773fde5fd8852", algorithm=MD5, qop="auth"
+Content-Length: 0
+
+
+print response end
+
+[2025-07-29 10:34:29.307] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:29.307] [debug] sip_print request start, request type=0
+REGISTER sip:35070000002000000001@192.168.2.241:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK503772396
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=957395486
+To: <sip:34070000002000000001@192.168.2.101:5065>
+Call-ID: 667277530
+CSeq: 2 REGISTER
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Authorization: Digest username="35070000002000000001", realm="3507000000", nonce="e8d81c33f41e0d6b513773fde5fd8852", uri="sip:35070000002000000001@192.168.2.241:5065", response="8d9e949683b38f05ed0ce160d60795b9", algorithm=MD5, cnonce="0a4f113b", qop=auth, nc=00000001
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Expires: 360000
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:34:29.307] [debug] sip_print response start, response type=0
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK503772396;received=192.168.2.101
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=957395486
+To: <sip:34070000002000000001@192.168.2.101:5065>
+Call-ID: 667277530
+CSeq: 2 REGISTER
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Date: 2025-08-04T19:34:26.762
+Expires: 360000
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:34:29.335] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:29.335] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaDeviceInfo-1754361266781;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromDev1754361266781
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 27b6fd3e42d97ec9be55b05e0c7db404@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   151
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>DeviceInfo</CmdType>
+<SN>640359</SN>
+<DeviceID>34070000002000000001</DeviceID>
+</Query>
+
+sip_print request end
+
+[2025-07-29 10:34:29.336] [info] got MESSAGE_NEW
+[2025-07-29 10:34:29.336] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:34:29.336] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:34:29.336] [info] Query CmdType: DeviceInfo, SN: 640359
+[2025-07-29 10:34:29.336] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaDeviceInfo-1754361266781;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromDev1754361266781
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 27b6fd3e42d97ec9be55b05e0c7db404@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   151
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>DeviceInfo</CmdType>
+<SN>640359</SN>
+<DeviceID>34070000002000000001</DeviceID>
+</Query>
+
+print request end
+
+[2025-07-29 10:34:29.337] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:29.337] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaCatalog-1754361266790;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromCat1754361266790
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 08ab26c9a61d8e4018663d96b98f0f86@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   148
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>Catalog</CmdType>
+<SN>925661</SN>
+<DeviceID>34070000002000000001</DeviceID>
+</Query>
+
+sip_print request end
+
+[2025-07-29 10:34:29.337] [info] got MESSAGE_NEW
+[2025-07-29 10:34:29.337] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:34:29.337] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:34:29.337] [info] Query CmdType: Catalog, SN: 925661
+[2025-07-29 10:34:29.338] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaCatalog-1754361266790;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromCat1754361266790
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 08ab26c9a61d8e4018663d96b98f0f86@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   148
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>Catalog</CmdType>
+<SN>925661</SN>
+<DeviceID>34070000002000000001</DeviceID>
+</Query>
+
+print request end
+
+[2025-07-29 10:34:29.398] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:29.398] [debug] sip_print request start, request type=25
+MESSAGE sip:35070000002000000001@192.168.2.241:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK952871959
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=2006217607
+To: <sip:35070000002000000001@192.168.2.241:5065>
+Call-ID: 2469445
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   211
+
+<?xml version="1.0" encoding="GB2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>925661</SN>
+<DeviceID>35070000002000000001</DeviceID>
+<SumNum>0</SumNum>
+<DeviceList Num="0">
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:29.398] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK952871959;received=192.168.2.101
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=2006217607
+To: <sip:35070000002000000001@192.168.2.241:5065>
+Call-ID: 2469445
+CSeq: 20 MESSAGE
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:34:29.399] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:34:29.410] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:29.410] [debug] sip_print request start, request type=25
+MESSAGE sip:35070000002000000001@192.168.2.241:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1702898958
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=227528625
+To: <sip:35070000002000000001@192.168.2.241:5065>
+Call-ID: 693058848
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   355
+
+<?xml version="1.0" encoding="GB2312"?>
+<Response>
+<CmdType>DeviceInfo</CmdType>
+<SN>640359</SN>
+<DeviceID>34070000002000000001</DeviceID>
+<Result>OK</Result>
+<DeviceType>SC Server</DeviceType>
+<Manufacturer>SC</Manufacturer>
+<Model>SC-GB28181</Model>
+<Firmware>20230625</Firmware>
+<MaxCamera>4</MaxCamera>
+<MaxAlarm>0</MaxAlarm>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:29.410] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1702898958;received=192.168.2.101
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=227528625
+To: <sip:35070000002000000001@192.168.2.241:5065>
+Call-ID: 693058848
+CSeq: 20 MESSAGE
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:34:29.410] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:34:32.612] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.612] [debug] sip_print request start, request type=23
+REGISTER sip:34070000002000000001@3407000000 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1010328866
+From: <sip:34020000001110000001@3407000000>;tag=186508390
+To: <sip:34020000001110000001@3407000000>
+Call-ID: 1022423426
+CSeq: 24 REGISTER
+Contact: <sip:34020000001110000001@192.168.2.64:5060>
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Expires: 3600
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:34:32.612] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.612] [info] response_register_401unauthorized success
+[2025-07-29 10:34:32.625] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.625] [debug] sip_print request start, request type=23
+REGISTER sip:34070000002000000001@3407000000 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK936311750
+From: <sip:34020000001110000001@3407000000>;tag=186508390
+To: <sip:34020000001110000001@3407000000>
+Call-ID: 1022423426
+CSeq: 25 REGISTER
+Contact: <sip:34020000001110000001@192.168.2.64:5060>
+Authorization: Digest username="34020000001110000001", realm="3407000000", nonce="34070000002000000001", uri="sip:34070000002000000001@3407000000", response="c0930fa284481fe8c28b81b5444719e0", algorithm=MD5
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Expires: 3600
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:34:32.625] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.625] [info] From Head Url: sip:34020000001110000001@3407000000
+[2025-07-29 10:34:32.625] [info] Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.626] [debug] Camera registration success,ip=192.168.2.64,port=5060,device=34020000001110000001
+[2025-07-29 10:34:32.626] [debug] Sql Change Command Is : insert or ignore into device(deviceid, ip, registerTime, port) values('34020000001110000001','192.168.2.64','2025-07-29T10:34:32.626+0800',5060);
+[2025-07-29 10:34:32.626] [debug] Sql Query Command Is : Select * from device where deviceid='34020000001110000001';
+[2025-07-29 10:34:32.634] [info] catalog query: 
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+</Query>
+
+[2025-07-29 10:34:32.635] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.635] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK928668490
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1053957686
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 275372855
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>0</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:34:32.636] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.636] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.636] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.636] [info] message_notify_deal
+[2025-07-29 10:34:32.636] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK928668490
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1053957686
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 275372855
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>0</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:34:32.638] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.638] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001110000001@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1777346622
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1783007367
+To: <sip:34020000001110000001@192.168.2.64:5060>
+Call-ID: 381704647
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   146
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>DeviceInfo</CmdType>
+<SN>1</SN>
+<DeviceID>34020000001110000001</DeviceID>
+</Query>
+
+sip_print request end
+
+[2025-07-29 10:34:32.639] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1777346622
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1783007367
+To: <sip:34020000001110000001@192.168.2.64:5060>;tag=712438952
+Call-ID: 381704647
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:34:32.639] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:34:32.640] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.640] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK872698494
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1934271815
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 609262726
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   381
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>DeviceInfo</CmdType>
+<SN>1</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<DeviceName>mobileDVR</DeviceName>
+<Result>OK</Result>
+<DeviceType>DVR</DeviceType>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>AE-MD5043</Model>
+<Firmware>V5.7.2.511411</Firmware>
+<MaxCamera>8</MaxCamera>
+<MaxAlarm>5</MaxAlarm>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.640] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.640] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.640] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.640] [info] Received Response CmdType: DeviceInfo, SN: 1, parentID: 34020000001110000001
+[2025-07-29 10:34:32.641] [info] process_deviceinfo_deal
+[2025-07-29 10:34:32.641] [info] Update SqlDate : update device set manufacturer='Manufacturer', model = 'AE-MD5043',firmware = 'V5.7.2.511411' where deviceid='34020000001110000001';
+[2025-07-29 10:34:32.648] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.648] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001110000001@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK925407309
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=552241272
+To: <sip:34020000001110000001@192.168.2.64:5060>
+Call-ID: 1742987470
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   143
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+</Query>
+
+sip_print request end
+
+[2025-07-29 10:34:32.649] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK925407309
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=552241272
+To: <sip:34020000001110000001@192.168.2.64:5060>;tag=451733702
+Call-ID: 1742987470
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:34:32.649] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:34:32.649] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.649] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1744257468
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=890494667
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1656908618
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   891
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="2">
+<Item>
+<DeviceID>34020000001310000001</DeviceID>
+<Name>Camera 01</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>AnalogChan</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000002</DeviceID>
+<Name>Camera 02</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>AnalogChan</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.650] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.650] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.650] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.650] [info] Received Response CmdType: Catalog, SN: 2, parentID: 34020000001110000001
+[2025-07-29 10:34:32.650] [info] process_catalog_deal
+[2025-07-29 10:34:32.650] [info] select * from device_channel where channelId='34020000001310000001';
+[2025-07-29 10:34:32.651] [info] There Is No Equment
+[2025-07-29 10:34:32.651] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000001', 'Camera 01','Manufacturer','Camera','Owner','CivilCode','AnalogChan','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.659] [info] select * from device_channel where channelId='34020000001310000002';
+[2025-07-29 10:34:32.659] [info] There Is No Equment
+[2025-07-29 10:34:32.660] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000002', 'Camera 02','Manufacturer','Camera','Owner','CivilCode','AnalogChan','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.667] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.667] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK302146777
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=106857917
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1719328775
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   891
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="2">
+<Item>
+<DeviceID>34020000001310000003</DeviceID>
+<Name>Camera 03</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>AnalogChan</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000004</DeviceID>
+<Name>Camera 04</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>AnalogChan</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.668] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.668] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.668] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.668] [info] Received Response CmdType: Catalog, SN: 2, parentID: 34020000001110000001
+[2025-07-29 10:34:32.668] [info] process_catalog_deal
+[2025-07-29 10:34:32.668] [info] select * from device_channel where channelId='34020000001310000003';
+[2025-07-29 10:34:32.669] [info] There Is No Equment
+[2025-07-29 10:34:32.669] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000003', 'Camera 03','Manufacturer','Camera','Owner','CivilCode','AnalogChan','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.676] [info] select * from device_channel where channelId='34020000001310000004';
+[2025-07-29 10:34:32.677] [info] There Is No Equment
+[2025-07-29 10:34:32.677] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000004', 'Camera 04','Manufacturer','Camera','Owner','CivilCode','AnalogChan','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.684] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.685] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK395523846
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=442319157
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1278534707
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   891
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="2">
+<Item>
+<DeviceID>34020000001310000005</DeviceID>
+<Name>IPCamera 01</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>0.0.0.0</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000006</DeviceID>
+<Name>IPCamera 02</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>0.0.0.0</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.686] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.686] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.686] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.687] [info] Received Response CmdType: Catalog, SN: 2, parentID: 34020000001110000001
+[2025-07-29 10:34:32.687] [info] process_catalog_deal
+[2025-07-29 10:34:32.687] [info] select * from device_channel where channelId='34020000001310000005';
+[2025-07-29 10:34:32.688] [info] There Is No Equment
+[2025-07-29 10:34:32.688] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000005', 'IPCamera 01','Manufacturer','Camera','Owner','CivilCode','0.0.0.0','34020000001110000001','0','1','0','OFF','0');
+[2025-07-29 10:34:32.699] [info] select * from device_channel where channelId='34020000001310000006';
+[2025-07-29 10:34:32.700] [info] There Is No Equment
+[2025-07-29 10:34:32.700] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000006', 'IPCamera 02','Manufacturer','Camera','Owner','CivilCode','0.0.0.0','34020000001110000001','0','1','0','OFF','0');
+[2025-07-29 10:34:32.706] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.706] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1939627300
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=973919156
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1966852516
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   891
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="2">
+<Item>
+<DeviceID>34020000001310000007</DeviceID>
+<Name>IPCamera 03</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>0.0.0.0</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000008</DeviceID>
+<Name>IPCamera 04</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>0.0.0.0</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.707] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.707] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.707] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.708] [info] Received Response CmdType: Catalog, SN: 2, parentID: 34020000001110000001
+[2025-07-29 10:34:32.708] [info] process_catalog_deal
+[2025-07-29 10:34:32.708] [info] select * from device_channel where channelId='34020000001310000007';
+[2025-07-29 10:34:32.708] [info] There Is No Equment
+[2025-07-29 10:34:32.708] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000007', 'IPCamera 03','Manufacturer','Camera','Owner','CivilCode','0.0.0.0','34020000001110000001','0','1','0','OFF','0');
+[2025-07-29 10:34:32.716] [info] select * from device_channel where channelId='34020000001310000008';
+[2025-07-29 10:34:32.717] [info] There Is No Equment
+[2025-07-29 10:34:32.717] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001310000008', 'IPCamera 04','Manufacturer','Camera','Owner','CivilCode','0.0.0.0','34020000001110000001','0','1','0','OFF','0');
+[2025-07-29 10:34:32.724] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.724] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK218386246
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1850501766
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 509796905
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   869
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="2">
+<Item>
+<DeviceID>34020000001340000001</DeviceID>
+<Name></Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>AlarmIn</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>Address</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001340000002</DeviceID>
+<Name></Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>AlarmIn</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>Address</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.725] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.725] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.725] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.725] [info] Received Response CmdType: Catalog, SN: 2, parentID: 34020000001110000001
+[2025-07-29 10:34:32.725] [info] process_catalog_deal
+[2025-07-29 10:34:32.725] [info] select * from device_channel where channelId='34020000001340000001';
+[2025-07-29 10:34:32.726] [info] There Is No Equment
+[2025-07-29 10:34:32.726] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001340000001', '','Manufacturer','AlarmIn','Owner','CivilCode','Address','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.733] [info] select * from device_channel where channelId='34020000001340000002';
+[2025-07-29 10:34:32.733] [info] There Is No Equment
+[2025-07-29 10:34:32.733] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001340000002', '','Manufacturer','AlarmIn','Owner','CivilCode','Address','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.740] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.740] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1840485656
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=2043355738
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1284460164
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   869
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="2">
+<Item>
+<DeviceID>34020000001340000003</DeviceID>
+<Name></Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>AlarmIn</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>Address</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001340000004</DeviceID>
+<Name></Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>AlarmIn</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>Address</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.742] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.742] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.742] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.742] [info] Received Response CmdType: Catalog, SN: 2, parentID: 34020000001110000001
+[2025-07-29 10:34:32.742] [info] process_catalog_deal
+[2025-07-29 10:34:32.742] [info] select * from device_channel where channelId='34020000001340000003';
+[2025-07-29 10:34:32.743] [info] There Is No Equment
+[2025-07-29 10:34:32.743] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001340000003', '','Manufacturer','AlarmIn','Owner','CivilCode','Address','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.751] [info] select * from device_channel where channelId='34020000001340000004';
+[2025-07-29 10:34:32.751] [info] There Is No Equment
+[2025-07-29 10:34:32.751] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001340000004', '','Manufacturer','AlarmIn','Owner','CivilCode','Address','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.758] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:32.758] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1749538655
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1672041077
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1759226875
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   886
+
+<?xml version="1.0" encoding="gb2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="2">
+<Item>
+<DeviceID>34020000001340000005</DeviceID>
+<Name>±®æØ÷’∂À</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>AlarmIn</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>Address</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001370000001</DeviceID>
+<Name>”Ô“Ù ‰≥ˆ</Name>
+<Manufacturer>Manufacturer</Manufacturer>
+<Model>AudioOut</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<Address>Address</Address>
+<Parental>0</Parental>
+<SafetyWay>0</SafetyWay>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:32.759] [info] got MESSAGE_NEW
+[2025-07-29 10:34:32.759] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:34:32.759] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:34:32.759] [info] Received Response CmdType: Catalog, SN: 2, parentID: 34020000001110000001
+[2025-07-29 10:34:32.759] [info] process_catalog_deal
+[2025-07-29 10:34:32.759] [info] select * from device_channel where channelId='34020000001340000005';
+[2025-07-29 10:34:32.760] [info] There Is No Equment
+[2025-07-29 10:34:32.760] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001340000005', '±®æØ÷’∂À','Manufacturer','AlarmIn','Owner','CivilCode','Address','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:32.769] [info] select * from device_channel where channelId='34020000001370000001';
+[2025-07-29 10:34:32.770] [info] There Is No Equment
+[2025-07-29 10:34:32.770] [info] insert into device_channel(channelId, name, manufacturer, model, owner, civilCode,address, parentId, safetyWay, registerWay, secrecy, status, parental) values('34020000001370000001', '”Ô“Ù ‰≥ˆ','Manufacturer','AudioOut','Owner','CivilCode','Address','34020000001110000001','0','1','0','ON','0');
+[2025-07-29 10:34:40.949] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:40.949] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaCatalog-1754361278403;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromCat1754361278403
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 915ab87b5c6eb3e620a96332f9a1ad91@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   148
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>Catalog</CmdType>
+<SN>758491</SN>
+<DeviceID>34070000002000000001</DeviceID>
+</Query>
+
+sip_print request end
+
+[2025-07-29 10:34:40.950] [info] got MESSAGE_NEW
+[2025-07-29 10:34:40.950] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:34:40.950] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:34:40.950] [info] Query CmdType: Catalog, SN: 758491
+[2025-07-29 10:34:40.951] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaCatalog-1754361278403;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromCat1754361278403
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 915ab87b5c6eb3e620a96332f9a1ad91@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   148
+
+<?xml version="1.0" encoding="GB2312"?>
+<Query>
+<CmdType>Catalog</CmdType>
+<SN>758491</SN>
+<DeviceID>34070000002000000001</DeviceID>
+</Query>
+
+print request end
+
+[2025-07-29 10:34:40.971] [debug] Recv Sip Print : 
+
+[2025-07-29 10:34:40.971] [debug] sip_print request start, request type=25
+MESSAGE sip:35070000002000000001@192.168.2.241:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1729406526
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=492489120
+To: <sip:35070000002000000001@192.168.2.241:5065>
+Call-ID: 1950556895
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:  4543
+
+<?xml version="1.0" encoding="GB2312"?>
+<Response>
+<CmdType>Catalog</CmdType>
+<SN>758491</SN>
+<DeviceID>35070000002000000001</DeviceID>
+<SumNum>14</SumNum>
+<DeviceList Num="14">
+<Item>
+<DeviceID>34020000001310000001</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000002</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000003</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000004</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000005</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000006</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000007</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+<Item>
+<DeviceID>34020000001310000008</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>OFF</Status>
+</Item>
+<Item>
+<DeviceID>34020000001340000001</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001340000002</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001340000003</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001340000004</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001340000005</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+<Item>
+<DeviceID>34020000001370000001</DeviceID>
+<Manufacturer>SC</Manufacturer>
+<Name>IPC</Name>
+<Model>IP Camera</Model>
+<Owner>Owner</Owner>
+<CivilCode>CivilCode</CivilCode>
+<ParentID>34070000002000000001</ParentID>
+<RegisterWay>1</RegisterWay>
+<Secrecy>0</Secrecy>
+<Status>ON</Status>
+</Item>
+</DeviceList>
+</Response>
+
+sip_print request end
+
+[2025-07-29 10:34:40.974] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1729406526;received=192.168.2.101
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=492489120
+To: <sip:35070000002000000001@192.168.2.241:5065>
+Call-ID: 1950556895
+CSeq: 20 MESSAGE
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:34:40.975] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:35:32.356] [debug] Recv Sip Print : 
+
+[2025-07-29 10:35:32.356] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK504311100
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1752854738
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1587912677
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>1</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:35:32.357] [info] got MESSAGE_NEW
+[2025-07-29 10:35:32.357] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:35:32.357] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:35:32.357] [info] message_notify_deal
+[2025-07-29 10:35:32.357] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK504311100
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1752854738
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1587912677
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>1</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:36:32.959] [debug] Recv Sip Print : 
+
+[2025-07-29 10:36:32.960] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1313151609
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1520481707
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 898648605
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:36:32.960] [info] got MESSAGE_NEW
+[2025-07-29 10:36:32.960] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:36:32.960] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:36:32.960] [info] message_notify_deal
+[2025-07-29 10:36:32.960] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1313151609
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1520481707
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 898648605
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>2</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:36:52.711] [debug] Recv Sip Print : 
+
+[2025-07-29 10:36:52.712] [debug] sip_print request start, request type=2
+INVITE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-7d0fdd8a8106b9852aa1e0e0e77c701b
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 27 INVITE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Content-Type: APPLICATION/SDP
+Max-forwards: 70
+Subject: 34020000001310000003:0700004699,35070000002000000001:0
+User-agent: WVP PRO
+Content-Length:   249
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.241
+s=Play
+c=IN IP4 192.168.2.241
+t=0 0
+m=video 30000 RTP/AVP 96 97 98 99
+a=recvonly
+a=rtpmap:96 PS/90000
+a=rtpmap:98 H264/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:99 H265/90000
+y=0700004699
+
+sip_print request end
+
+[2025-07-29 10:36:52.712] [debug] sip_print response start, response type=2
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-7d0fdd8a8106b9852aa1e0e0e77c701b
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 27 INVITE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:36:52.713] [info] got CALL_INVITE
+[2025-07-29 10:36:52.713] [info] Message Invite Deal!
+[2025-07-29 10:36:52.713] [debug] sip_print request start, request type=2
+INVITE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-7d0fdd8a8106b9852aa1e0e0e77c701b
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 27 INVITE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Content-Type: APPLICATION/SDP
+Max-forwards: 70
+Subject: 34020000001310000003:0700004699,35070000002000000001:0
+User-agent: WVP PRO
+Content-Length:   249
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.241
+s=Play
+c=IN IP4 192.168.2.241
+t=0 0
+m=video 30000 RTP/AVP 96 97 98 99
+a=recvonly
+a=rtpmap:96 PS/90000
+a=rtpmap:98 H264/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:99 H265/90000
+y=0700004699
+
+sip_print request end
+
+[2025-07-29 10:36:52.713] [debug] sip_print response start, response type=2
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-7d0fdd8a8106b9852aa1e0e0e77c701b
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 27 INVITE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:36:52.713] [debug] SDP MSG Print
+[2025-07-29 10:36:52.713] [debug] Count : 0
+[2025-07-29 10:36:52.713] [debug]  data : 0
+[2025-07-29 10:36:52.714] [debug] Count : 1
+[2025-07-29 10:36:52.714] [debug]  data : 34020000001310000003
+[2025-07-29 10:36:52.714] [debug] Count : 2
+[2025-07-29 10:36:52.714] [debug]  data : 0
+[2025-07-29 10:36:52.714] [debug] Count : 3
+[2025-07-29 10:36:52.714] [debug]  data : 0
+[2025-07-29 10:36:52.714] [debug] Count : 4
+[2025-07-29 10:36:52.714] [debug]  data : IP4
+[2025-07-29 10:36:52.714] [debug] Count : 5
+[2025-07-29 10:36:52.714] [debug]  data : 192.168.2.241
+[2025-07-29 10:36:52.714] [debug] Count : 6
+[2025-07-29 10:36:52.714] [debug]  data : Play
+[2025-07-29 10:36:52.714] [debug] Count : 7
+[2025-07-29 10:36:52.714] [debug] Count : 8
+[2025-07-29 10:36:52.714] [debug] CONNECT MSG Print
+[2025-07-29 10:36:52.714] [debug] Count : 0
+[2025-07-29 10:36:52.714] [debug]  data : IN
+[2025-07-29 10:36:52.714] [debug] Count : 1
+[2025-07-29 10:36:52.715] [debug]  data : IP4
+[2025-07-29 10:36:52.715] [debug] Count : 2
+[2025-07-29 10:36:52.715] [debug]  data : 192.168.2.241
+[2025-07-29 10:36:52.715] [debug] Count : 3
+[2025-07-29 10:36:52.715] [debug] Count : 4
+[2025-07-29 10:36:52.715] [debug] VIDEO SDP MSG Print
+[2025-07-29 10:36:52.715] [debug] Count : 0
+[2025-07-29 10:36:52.715] [debug]  data : video
+[2025-07-29 10:36:52.715] [debug] Count : 1
+[2025-07-29 10:36:52.715] [debug]  data : 30000
+[2025-07-29 10:36:52.715] [debug] Count : 2
+[2025-07-29 10:36:52.715] [debug] Count : 3
+[2025-07-29 10:36:52.715] [debug]  data : RTP/AVP
+[2025-07-29 10:36:52.715] [debug] Count : 4
+[2025-07-29 10:36:52.715] [debug] Play Body!
+[2025-07-29 10:36:52.715] [debug] ssrc: 0700004699
+[2025-07-29 10:36:52.717] [info] GET ip : 192.168.2.64 ,port : 5060
+[2025-07-29 10:36:52.717] [info] INVITE
+[2025-07-29 10:36:52.718] [info] eXosip_call_send_initial_invite success: call_id=3
+[2025-07-29 10:36:52.718] [info] Call Invite End!
+[2025-07-29 10:36:52.724] [debug] Recv Sip Print : 
+
+[2025-07-29 10:36:52.724] [debug] sip_print request start, request type=7
+INVITE sip:34020000001310000003@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK651887029
+From: <sip:34070000002000000001@3407000000>;tag=1157781634
+To: <sip:34020000001310000003@192.168.2.64:5060>
+Call-ID: 1810862740
+CSeq: 20 INVITE
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Content-Type: application/sdp
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Subject: 34020000001310000003:0,192.168.2.101:0
+Content-Length:   222
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+c=IN IP4 192.168.2.101
+t=0 0
+m=video 10000 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700004699
+
+sip_print request end
+
+[2025-07-29 10:36:52.725] [debug] sip_print response start, response type=7
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK651887029
+From: <sip:34070000002000000001@3407000000>;tag=1157781634
+To: <sip:34020000001310000003@192.168.2.64:5060>;tag=1780310580
+Call-ID: 1810862740
+CSeq: 20 INVITE
+Contact: <sip:34020000001310000003@192.168.2.64:5060>
+Content-Type: application/SDP
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   242
+
+v=0
+o=34020000001110000001 0 0 IN IP4 192.168.2.64
+s=mobileDVR
+c=IN IP4 192.168.2.64
+t=0 0
+m=video 62000 RTP/AVP 96
+a=sendonly
+a=rtpmap:96 PS/90000
+a=username:34020000001110000001
+a=password:zx123456
+a=filesize:0
+y=0700004699
+f=
+
+sip_print response end
+
+
+[2025-07-29 10:36:52.725] [info] EXOSIP_CALL_ANSWERED type=7: The server receives an invite (SDP) confirmation reply from the client
+[2025-07-29 10:36:52.725] [debug] 
+print request start
+type=7
+INVITE sip:34020000001310000003@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK651887029
+From: <sip:34070000002000000001@3407000000>;tag=1157781634
+To: <sip:34020000001310000003@192.168.2.64:5060>
+Call-ID: 1810862740
+CSeq: 20 INVITE
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Content-Type: application/sdp
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Subject: 34020000001310000003:0,192.168.2.101:0
+Content-Length:   222
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+c=IN IP4 192.168.2.101
+t=0 0
+m=video 10000 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700004699
+
+print request end
+
+[2025-07-29 10:36:52.726] [debug] 
+print response start
+type=7
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK651887029
+From: <sip:34070000002000000001@3407000000>;tag=1157781634
+To: <sip:34020000001310000003@192.168.2.64:5060>;tag=1780310580
+Call-ID: 1810862740
+CSeq: 20 INVITE
+Contact: <sip:34020000001310000003@192.168.2.64:5060>
+Content-Type: application/SDP
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   242
+
+v=0
+o=34020000001110000001 0 0 IN IP4 192.168.2.64
+s=mobileDVR
+c=IN IP4 192.168.2.64
+t=0 0
+m=video 62000 RTP/AVP 96
+a=sendonly
+a=rtpmap:96 PS/90000
+a=username:34020000001110000001
+a=password:zx123456
+a=filesize:0
+y=0700004699
+f=
+
+print response end
+
+[2025-07-29 10:36:52.727] [debug] 
+print ack_request start
+type=7
+INVITE sip:34020000001310000003@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK651887029
+From: <sip:34070000002000000001@3407000000>;tag=1157781634
+To: <sip:34020000001310000003@192.168.2.64:5060>
+Call-ID: 1810862740
+CSeq: 20 INVITE
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Content-Type: application/sdp
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Subject: 34020000001310000003:0,192.168.2.101:0
+Content-Length:   222
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+c=IN IP4 192.168.2.101
+t=0 0
+m=video 10000 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700004699
+
+print ack_request end
+
+[2025-07-29 10:36:52.727] [info] video INVITE
+[2025-07-29 10:36:52.727] [info] 200OK Send Begin : SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-7d0fdd8a8106b9852aa1e0e0e77c701b
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 27 INVITE
+Contact: <sip:34020000001310000003@999.999.999.999:99999>
+Content-Type: application/sdp
+User-Agent: eXosip/5.0.0
+Content-Length:   221
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+t=0 0
+c=IN IP4 192.168.2.101
+m=video 5065 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700004699
+
+[2025-07-29 10:36:52.728] [info] video_invite_answer success: call_id=0, dialog_id=2
+[2025-07-29 10:36:52.728] [debug] VIDEO SDP MSG Print
+[2025-07-29 10:36:52.728] [debug] Count : 0
+[2025-07-29 10:36:52.728] [debug]  data : video
+[2025-07-29 10:36:52.728] [debug] Count : 1
+[2025-07-29 10:36:52.728] [debug]  data : 30000
+[2025-07-29 10:36:52.728] [debug] Count : 2
+[2025-07-29 10:36:52.728] [debug] Count : 3
+[2025-07-29 10:36:52.728] [debug]  data : RTP/AVP
+[2025-07-29 10:36:52.728] [debug] Count : 4
+[2025-07-29 10:36:52.728] [debug] ssrc: 0700004699
+[2025-07-29 10:36:55.747] [info] received Content-Type: application/json; charset=utf-8
+
+[2025-07-29 10:36:55.747] [info] Http Url Send Ok! http://127.0.0.1:18082/index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B9395B&ssrc=0700004699&dst_url=192.168.2.241&dst_port=30000&is_udp=1
+[2025-07-29 10:36:55.747] [debug] Recv Sip Print : 
+
+[2025-07-29 10:36:55.747] [debug] sip_print request start, request type=12
+INVITE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-7d0fdd8a8106b9852aa1e0e0e77c701b
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 27 INVITE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Content-Type: APPLICATION/SDP
+Max-forwards: 70
+Subject: 34020000001310000003:0700004699,35070000002000000001:0
+User-agent: WVP PRO
+Content-Length:   249
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.241
+s=Play
+c=IN IP4 192.168.2.241
+t=0 0
+m=video 30000 RTP/AVP 96 97 98 99
+a=recvonly
+a=rtpmap:96 PS/90000
+a=rtpmap:98 H264/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:99 H265/90000
+y=0700004699
+
+sip_print request end
+
+[2025-07-29 10:36:55.748] [debug] sip_print response start, response type=12
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-7d0fdd8a8106b9852aa1e0e0e77c701b
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 27 INVITE
+Contact: <sip:34020000001310000003@192.168.2.101:5065>
+Content-Type: application/sdp
+User-Agent: eXosip/5.0.0
+Content-Length:   221
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+t=0 0
+c=IN IP4 192.168.2.101
+m=video 5065 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700004699
+
+sip_print response end
+
+
+[2025-07-29 10:36:55.748] [info] got CALL_ACK: begin pushing rtp stream...
+[2025-07-29 10:37:33.133] [debug] Recv Sip Print : 
+
+[2025-07-29 10:37:33.134] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1943668931
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1853924501
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 397469012
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>3</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:37:33.134] [info] got MESSAGE_NEW
+[2025-07-29 10:37:33.134] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:37:33.134] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:37:33.134] [info] message_notify_deal
+[2025-07-29 10:37:33.135] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1943668931
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1853924501
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 397469012
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>3</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:38:32.726] [debug] Recv Sip Print : 
+
+[2025-07-29 10:38:32.727] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK960505259
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1375348939
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 388887790
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>4</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:38:32.727] [info] got MESSAGE_NEW
+[2025-07-29 10:38:32.727] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:38:32.727] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:38:32.727] [info] message_notify_deal
+[2025-07-29 10:38:32.727] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK960505259
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=1375348939
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 388887790
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>4</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:39:32.320] [debug] Recv Sip Print : 
+
+[2025-07-29 10:39:32.320] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK226197206
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=973045783
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 2001630929
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>5</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:39:32.320] [info] got MESSAGE_NEW
+[2025-07-29 10:39:32.320] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:39:32.320] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:39:32.320] [info] message_notify_deal
+[2025-07-29 10:39:32.320] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK226197206
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=973045783
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 2001630929
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>5</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:40:32.923] [debug] Recv Sip Print : 
+
+[2025-07-29 10:40:32.923] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK350838571
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=776187537
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 356067146
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>6</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:40:32.924] [info] got MESSAGE_NEW
+[2025-07-29 10:40:32.924] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:40:32.924] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:40:32.924] [info] message_notify_deal
+[2025-07-29 10:40:32.924] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK350838571
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=776187537
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 356067146
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>6</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:41:14.831] [debug] Recv Sip Print : 
+
+[2025-07-29 10:41:14.832] [debug] sip_print request start, request type=14
+BYE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:41:14.832] [debug] sip_print response start, response type=14
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:41:14.832] [info] unhandled sip evt type: 14
+[2025-07-29 10:41:14.832] [debug] Recv Sip Print : 
+
+[2025-07-29 10:41:14.832] [debug] sip_print request start, request type=21
+BYE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:41:14.832] [debug] sip_print response start, response type=21
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:41:14.832] [info] got CALL_CLOSED: stop pushing rtp stream...
+[2025-07-29 10:41:14.832] [debug] 
+print request start
+type=21
+BYE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length: 0
+
+
+print request end
+
+[2025-07-29 10:41:14.833] [debug] 
+print response start
+type=21
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+print response end
+
+[2025-07-29 10:41:14.833] [info] send_bye_toIPC!
+[2025-07-29 10:41:14.833] [debug] sip_print request start, request type=21
+BYE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:41:14.833] [debug] sip_print response start, response type=21
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d18d7eef2002218911184b1d2b0ccb84;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361410136
+To: <sip:34020000001310000003@3507000000>;tag=978296291
+Call-ID: 04c1d556c83b2891fba28cfb2932c562@0.0.0.0
+CSeq: 28 BYE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:41:14.833] [info] To Head Url: sip:34020000001310000003@3507000000
+[2025-07-29 10:41:14.834] [info] Stop Id Channal : 34020000001310000003
+[2025-07-29 10:41:14.835] [error] Message Invite Get Ssrc Failed!
+[2025-07-29 10:41:14.835] [info] stopSendRtp httpStr : http://127.0.0.1:18082/index/api/stopSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=5F5E101
+[2025-07-29 10:41:14.838] [info] Http Url Send Ok!
+[2025-07-29 10:41:14.839] [debug] Recv Sip Print : 
+
+[2025-07-29 10:41:14.839] [debug] sip_print request start, request type=27
+BYE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1736400924
+From: <sip:34070000002000000001@3407000000>;tag=699936748
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 162291068
+CSeq: 20 BYE
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:41:14.840] [debug] sip_print response start, response type=27
+SIP/2.0 481 Call Leg/Transaction Does Not Exist
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1736400924
+From: <sip:34070000002000000001@3407000000>;tag=699936748
+To: <sip:34020000001310000003@192.168.2.64>;tag=2091566086
+Call-ID: 162291068
+CSeq: 20 BYE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:41:14.840] [info] EXOSIP_MESSAGE_REQUESTFAILURE: Request  Failure
+[2025-07-29 10:41:33.017] [debug] Recv Sip Print : 
+
+[2025-07-29 10:41:33.017] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1439103015
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=61995310
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 634006284
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>7</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:41:33.017] [info] got MESSAGE_NEW
+[2025-07-29 10:41:33.018] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:41:33.018] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:41:33.018] [info] message_notify_deal
+[2025-07-29 10:41:33.018] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1439103015
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=61995310
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 634006284
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>7</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:41:46.845] [debug] Recv Sip Print : 
+
+[2025-07-29 10:41:46.845] [info] unhandled sip evt type: 22
+[2025-07-29 10:42:32.610] [debug] Recv Sip Print : 
+
+[2025-07-29 10:42:32.610] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK287366623
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=853650617
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1023803404
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>8</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:42:32.611] [info] got MESSAGE_NEW
+[2025-07-29 10:42:32.611] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:42:32.611] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:42:32.611] [info] message_notify_deal
+[2025-07-29 10:42:32.611] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK287366623
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=853650617
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1023803404
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>8</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:42:57.787] [debug] Recv Sip Print : 
+
+[2025-07-29 10:42:57.787] [debug] sip_print request start, request type=2
+INVITE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-cb6d8014212b38cb7f38b900a47136bb
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 29 INVITE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Content-Type: APPLICATION/SDP
+Max-forwards: 70
+Subject: 34020000001310000003:0700000818,35070000002000000001:0
+User-agent: WVP PRO
+Content-Length:   249
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.241
+s=Play
+c=IN IP4 192.168.2.241
+t=0 0
+m=video 30002 RTP/AVP 96 97 98 99
+a=recvonly
+a=rtpmap:96 PS/90000
+a=rtpmap:98 H264/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:99 H265/90000
+y=0700000818
+
+sip_print request end
+
+[2025-07-29 10:42:57.788] [debug] sip_print response start, response type=2
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-cb6d8014212b38cb7f38b900a47136bb
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 29 INVITE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:42:57.788] [info] got CALL_INVITE
+[2025-07-29 10:42:57.788] [info] Message Invite Deal!
+[2025-07-29 10:42:57.788] [debug] sip_print request start, request type=2
+INVITE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-cb6d8014212b38cb7f38b900a47136bb
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 29 INVITE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Content-Type: APPLICATION/SDP
+Max-forwards: 70
+Subject: 34020000001310000003:0700000818,35070000002000000001:0
+User-agent: WVP PRO
+Content-Length:   249
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.241
+s=Play
+c=IN IP4 192.168.2.241
+t=0 0
+m=video 30002 RTP/AVP 96 97 98 99
+a=recvonly
+a=rtpmap:96 PS/90000
+a=rtpmap:98 H264/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:99 H265/90000
+y=0700000818
+
+sip_print request end
+
+[2025-07-29 10:42:57.788] [debug] sip_print response start, response type=2
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-cb6d8014212b38cb7f38b900a47136bb
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 29 INVITE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:42:57.789] [debug] SDP MSG Print
+[2025-07-29 10:42:57.789] [debug] Count : 0
+[2025-07-29 10:42:57.789] [debug]  data : 0
+[2025-07-29 10:42:57.789] [debug] Count : 1
+[2025-07-29 10:42:57.789] [debug]  data : 34020000001310000003
+[2025-07-29 10:42:57.789] [debug] Count : 2
+[2025-07-29 10:42:57.789] [debug]  data : 0
+[2025-07-29 10:42:57.789] [debug] Count : 3
+[2025-07-29 10:42:57.789] [debug]  data : 0
+[2025-07-29 10:42:57.789] [debug] Count : 4
+[2025-07-29 10:42:57.789] [debug]  data : IP4
+[2025-07-29 10:42:57.789] [debug] Count : 5
+[2025-07-29 10:42:57.789] [debug]  data : 192.168.2.241
+[2025-07-29 10:42:57.789] [debug] Count : 6
+[2025-07-29 10:42:57.789] [debug]  data : Play
+[2025-07-29 10:42:57.789] [debug] Count : 7
+[2025-07-29 10:42:57.789] [debug] Count : 8
+[2025-07-29 10:42:57.789] [debug] CONNECT MSG Print
+[2025-07-29 10:42:57.789] [debug] Count : 0
+[2025-07-29 10:42:57.789] [debug]  data : IN
+[2025-07-29 10:42:57.790] [debug] Count : 1
+[2025-07-29 10:42:57.790] [debug]  data : IP4
+[2025-07-29 10:42:57.790] [debug] Count : 2
+[2025-07-29 10:42:57.790] [debug]  data : 192.168.2.241
+[2025-07-29 10:42:57.790] [debug] Count : 3
+[2025-07-29 10:42:57.790] [debug] Count : 4
+[2025-07-29 10:42:57.790] [debug] VIDEO SDP MSG Print
+[2025-07-29 10:42:57.790] [debug] Count : 0
+[2025-07-29 10:42:57.790] [debug]  data : video
+[2025-07-29 10:42:57.790] [debug] Count : 1
+[2025-07-29 10:42:57.790] [debug]  data : 30002
+[2025-07-29 10:42:57.790] [debug] Count : 2
+[2025-07-29 10:42:57.790] [debug] Count : 3
+[2025-07-29 10:42:57.790] [debug]  data : RTP/AVP
+[2025-07-29 10:42:57.790] [debug] Count : 4
+[2025-07-29 10:42:57.790] [debug] Play Body!
+[2025-07-29 10:42:57.790] [debug] ssrc: 0700000818
+[2025-07-29 10:42:57.791] [info] GET ip : 192.168.2.64 ,port : 5060
+[2025-07-29 10:42:57.791] [info] INVITE
+[2025-07-29 10:42:57.792] [info] eXosip_call_send_initial_invite success: call_id=7
+[2025-07-29 10:42:57.792] [info] Call Invite End!
+[2025-07-29 10:42:57.797] [debug] Recv Sip Print : 
+
+[2025-07-29 10:42:57.797] [debug] sip_print request start, request type=7
+INVITE sip:34020000001310000003@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1562984528
+From: <sip:34070000002000000001@3407000000>;tag=882400466
+To: <sip:34020000001310000003@192.168.2.64:5060>
+Call-ID: 790168476
+CSeq: 20 INVITE
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Content-Type: application/sdp
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Subject: 34020000001310000003:0,192.168.2.101:0
+Content-Length:   222
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+c=IN IP4 192.168.2.101
+t=0 0
+m=video 10000 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700000818
+
+sip_print request end
+
+[2025-07-29 10:42:57.798] [debug] sip_print response start, response type=7
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1562984528
+From: <sip:34070000002000000001@3407000000>;tag=882400466
+To: <sip:34020000001310000003@192.168.2.64:5060>;tag=1612059889
+Call-ID: 790168476
+CSeq: 20 INVITE
+Contact: <sip:34020000001310000003@192.168.2.64:5060>
+Content-Type: application/SDP
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   242
+
+v=0
+o=34020000001110000001 0 0 IN IP4 192.168.2.64
+s=mobileDVR
+c=IN IP4 192.168.2.64
+t=0 0
+m=video 62002 RTP/AVP 96
+a=sendonly
+a=rtpmap:96 PS/90000
+a=username:34020000001110000001
+a=password:zx123456
+a=filesize:0
+y=0700000818
+f=
+
+sip_print response end
+
+
+[2025-07-29 10:42:57.798] [info] EXOSIP_CALL_ANSWERED type=7: The server receives an invite (SDP) confirmation reply from the client
+[2025-07-29 10:42:57.798] [debug] 
+print request start
+type=7
+INVITE sip:34020000001310000003@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1562984528
+From: <sip:34070000002000000001@3407000000>;tag=882400466
+To: <sip:34020000001310000003@192.168.2.64:5060>
+Call-ID: 790168476
+CSeq: 20 INVITE
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Content-Type: application/sdp
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Subject: 34020000001310000003:0,192.168.2.101:0
+Content-Length:   222
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+c=IN IP4 192.168.2.101
+t=0 0
+m=video 10000 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700000818
+
+print request end
+
+[2025-07-29 10:42:57.799] [debug] 
+print response start
+type=7
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1562984528
+From: <sip:34070000002000000001@3407000000>;tag=882400466
+To: <sip:34020000001310000003@192.168.2.64:5060>;tag=1612059889
+Call-ID: 790168476
+CSeq: 20 INVITE
+Contact: <sip:34020000001310000003@192.168.2.64:5060>
+Content-Type: application/SDP
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   242
+
+v=0
+o=34020000001110000001 0 0 IN IP4 192.168.2.64
+s=mobileDVR
+c=IN IP4 192.168.2.64
+t=0 0
+m=video 62002 RTP/AVP 96
+a=sendonly
+a=rtpmap:96 PS/90000
+a=username:34020000001110000001
+a=password:zx123456
+a=filesize:0
+y=0700000818
+f=
+
+print response end
+
+[2025-07-29 10:42:57.800] [debug] 
+print ack_request start
+type=7
+INVITE sip:34020000001310000003@192.168.2.64:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1562984528
+From: <sip:34070000002000000001@3407000000>;tag=882400466
+To: <sip:34020000001310000003@192.168.2.64:5060>
+Call-ID: 790168476
+CSeq: 20 INVITE
+Contact: <sip:34070000002000000001@192.168.2.101:5065>
+Content-Type: application/sdp
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Subject: 34020000001310000003:0,192.168.2.101:0
+Content-Length:   222
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+c=IN IP4 192.168.2.101
+t=0 0
+m=video 10000 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700000818
+
+print ack_request end
+
+[2025-07-29 10:42:57.800] [info] video INVITE
+[2025-07-29 10:42:57.800] [info] 200OK Send Begin : SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-cb6d8014212b38cb7f38b900a47136bb
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 29 INVITE
+Contact: <sip:34020000001310000003@999.999.999.999:99999>
+Content-Type: application/sdp
+User-Agent: eXosip/5.0.0
+Content-Length:   221
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+t=0 0
+c=IN IP4 192.168.2.101
+m=video 5065 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700000818
+
+[2025-07-29 10:42:57.801] [info] video_invite_answer success: call_id=0, dialog_id=6
+[2025-07-29 10:42:57.801] [debug] VIDEO SDP MSG Print
+[2025-07-29 10:42:57.801] [debug] Count : 0
+[2025-07-29 10:42:57.801] [debug]  data : video
+[2025-07-29 10:42:57.801] [debug] Count : 1
+[2025-07-29 10:42:57.801] [debug]  data : 30002
+[2025-07-29 10:42:57.801] [debug] Count : 2
+[2025-07-29 10:42:57.801] [debug] Count : 3
+[2025-07-29 10:42:57.801] [debug]  data : RTP/AVP
+[2025-07-29 10:42:57.801] [debug] Count : 4
+[2025-07-29 10:42:57.801] [debug] ssrc: 0700000818
+[2025-07-29 10:43:00.809] [info] received Content-Type: application/json; charset=utf-8
+
+[2025-07-29 10:43:00.809] [info] Http Url Send Ok! http://127.0.0.1:18082/index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B92A32&ssrc=0700000818&dst_url=192.168.2.241&dst_port=30002&is_udp=1
+[2025-07-29 10:43:00.809] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:00.809] [debug] sip_print request start, request type=12
+INVITE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-cb6d8014212b38cb7f38b900a47136bb
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 29 INVITE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Content-Type: APPLICATION/SDP
+Max-forwards: 70
+Subject: 34020000001310000003:0700000818,35070000002000000001:0
+User-agent: WVP PRO
+Content-Length:   249
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.241
+s=Play
+c=IN IP4 192.168.2.241
+t=0 0
+m=video 30002 RTP/AVP 96 97 98 99
+a=recvonly
+a=rtpmap:96 PS/90000
+a=rtpmap:98 H264/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:99 H265/90000
+y=0700000818
+
+sip_print request end
+
+[2025-07-29 10:43:00.810] [debug] sip_print response start, response type=12
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.241:5065;rport=5065;branch=z9hG4bK-343638-cb6d8014212b38cb7f38b900a47136bb
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 29 INVITE
+Contact: <sip:34020000001310000003@192.168.2.101:5065>
+Content-Type: application/sdp
+User-Agent: eXosip/5.0.0
+Content-Length:   221
+
+v=0
+o=34020000001310000003 0 0 IN IP4 192.168.2.101
+s=Play
+t=0 0
+c=IN IP4 192.168.2.101
+m=video 5065 RTP/AVP 96 97 98
+a=rtpmap:96 PS/90000
+a=rtpmap:97 MPEG4/90000
+a=rtpmap:98 H264/90000
+a=recvonly
+y=0700000818
+
+sip_print response end
+
+
+[2025-07-29 10:43:00.810] [info] got CALL_ACK: begin pushing rtp stream...
+[2025-07-29 10:43:11.735] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:11.735] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789147;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789147
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 19b0a29ccab820f6edb2ff2950185539@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>968321</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:11.735] [info] got MESSAGE_NEW
+[2025-07-29 10:43:11.735] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:11.735] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:11.735] [info] Control CmdType: DeviceControl, SN: 968321
+[2025-07-29 10:43:11.735] [info] Device Control!
+[2025-07-29 10:43:11.736] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:11.736] [debug] Node: SN = 968321
+[2025-07-29 10:43:11.736] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:11.736] [debug] Node: PTZCmd = A50F01011E1E1002
+[2025-07-29 10:43:11.736] [debug] Node: Info = 
+[2025-07-29 10:43:11.738] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>3</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:11.738] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789147;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789147
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 19b0a29ccab820f6edb2ff2950185539@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>968321</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:11.743] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:11.743] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1469148221
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1438696951
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 1869911946
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   243
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>3</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:11.745] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1469148221
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1438696951
+To: <sip:34020000001310000003@192.168.2.64>;tag=1213131064
+Call-ID: 1869911946
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:11.746] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:11.834] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:11.834] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789250;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789250
+To: <sip:34070000002000000001@3507000000>
+Call-ID: eade945a18719b52c0d76fb18838cad1@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>883604</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:11.835] [info] got MESSAGE_NEW
+[2025-07-29 10:43:11.835] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:11.835] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:11.835] [info] Control CmdType: DeviceControl, SN: 883604
+[2025-07-29 10:43:11.835] [info] Device Control!
+[2025-07-29 10:43:11.835] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:11.835] [debug] Node: SN = 883604
+[2025-07-29 10:43:11.835] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:11.835] [debug] Node: PTZCmd = A50F01001E1E1001
+[2025-07-29 10:43:11.835] [debug] Node: Info = 
+[2025-07-29 10:43:11.836] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>4</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:11.837] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789250;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789250
+To: <sip:34070000002000000001@3507000000>
+Call-ID: eade945a18719b52c0d76fb18838cad1@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>883604</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:11.842] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:11.842] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1575113809
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=710079939
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 808133717
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   243
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>4</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:11.842] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1575113809
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=710079939
+To: <sip:34020000001310000003@192.168.2.64>;tag=1167508177
+Call-ID: 808133717
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:11.842] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:12.035] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.035] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789451;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789451
+To: <sip:34070000002000000001@3507000000>
+Call-ID: a0c59e161c397f1a9607c22a3a33b56d@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>243415</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.035] [info] got MESSAGE_NEW
+[2025-07-29 10:43:12.036] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:12.036] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:12.036] [info] Control CmdType: DeviceControl, SN: 243415
+[2025-07-29 10:43:12.036] [info] Device Control!
+[2025-07-29 10:43:12.036] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:12.036] [debug] Node: SN = 243415
+[2025-07-29 10:43:12.036] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:12.036] [debug] Node: PTZCmd = A50F01011E1E1002
+[2025-07-29 10:43:12.036] [debug] Node: Info = 
+[2025-07-29 10:43:12.037] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>5</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:12.038] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789451;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789451
+To: <sip:34070000002000000001@3507000000>
+Call-ID: a0c59e161c397f1a9607c22a3a33b56d@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>243415</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:12.042] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.042] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK786565147
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=188730925
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 1016343308
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   243
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>5</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.042] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK786565147
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=188730925
+To: <sip:34020000001310000003@192.168.2.64>;tag=391257523
+Call-ID: 1016343308
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:12.043] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:12.145] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.145] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789555;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789555
+To: <sip:34070000002000000001@3507000000>
+Call-ID: a8ac6481fd3d04cde86ade2c625108ac@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>369969</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.146] [info] got MESSAGE_NEW
+[2025-07-29 10:43:12.146] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:12.146] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:12.147] [info] Control CmdType: DeviceControl, SN: 369969
+[2025-07-29 10:43:12.147] [info] Device Control!
+[2025-07-29 10:43:12.147] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:12.147] [debug] Node: SN = 369969
+[2025-07-29 10:43:12.147] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:12.147] [debug] Node: PTZCmd = A50F01001E1E1001
+[2025-07-29 10:43:12.147] [debug] Node: Info = 
+[2025-07-29 10:43:12.149] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>6</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:12.149] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789555;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789555
+To: <sip:34070000002000000001@3507000000>
+Call-ID: a8ac6481fd3d04cde86ade2c625108ac@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>369969</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:12.153] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.153] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1751719151
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1047470086
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 114757347
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   243
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>6</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.154] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1751719151
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1047470086
+To: <sip:34020000001310000003@192.168.2.64>;tag=235070495
+Call-ID: 114757347
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:12.154] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:12.356] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.356] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789773;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789773
+To: <sip:34070000002000000001@3507000000>
+Call-ID: ebd3c0f7868e60242ccbb77d76915c57@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>567279</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.357] [info] got MESSAGE_NEW
+[2025-07-29 10:43:12.357] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:12.357] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:12.357] [info] Control CmdType: DeviceControl, SN: 567279
+[2025-07-29 10:43:12.357] [info] Device Control!
+[2025-07-29 10:43:12.357] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:12.357] [debug] Node: SN = 567279
+[2025-07-29 10:43:12.358] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:12.358] [debug] Node: PTZCmd = A50F01011E1E1002
+[2025-07-29 10:43:12.358] [debug] Node: Info = 
+[2025-07-29 10:43:12.359] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>7</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:12.359] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789773;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789773
+To: <sip:34070000002000000001@3507000000>
+Call-ID: ebd3c0f7868e60242ccbb77d76915c57@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>567279</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:12.387] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.387] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK949008802
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1743602542
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 1937044297
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   243
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>7</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.388] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK949008802
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1743602542
+To: <sip:34020000001310000003@192.168.2.64>;tag=578724353
+Call-ID: 1937044297
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:12.388] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:12.447] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.448] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789863;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789863
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 4c77ec19a5295b3701272e171aac159a@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>280464</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.448] [info] got MESSAGE_NEW
+[2025-07-29 10:43:12.448] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:12.448] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:12.448] [info] Control CmdType: DeviceControl, SN: 280464
+[2025-07-29 10:43:12.448] [info] Device Control!
+[2025-07-29 10:43:12.448] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:12.448] [debug] Node: SN = 280464
+[2025-07-29 10:43:12.448] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:12.448] [debug] Node: PTZCmd = A50F01001E1E1001
+[2025-07-29 10:43:12.448] [debug] Node: Info = 
+[2025-07-29 10:43:12.450] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>8</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:12.450] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361789863;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361789863
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 4c77ec19a5295b3701272e171aac159a@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>280464</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:12.455] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.455] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK218729188
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=676149790
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 1008193894
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   243
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>8</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.455] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK218729188
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=676149790
+To: <sip:34020000001310000003@192.168.2.64>;tag=1151599658
+Call-ID: 1008193894
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:12.456] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:12.856] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.856] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361790272;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361790272
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 909b765206a8686d26c4d2621cc8fb40@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>964914</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.856] [info] got MESSAGE_NEW
+[2025-07-29 10:43:12.856] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:12.857] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:12.857] [info] Control CmdType: DeviceControl, SN: 964914
+[2025-07-29 10:43:12.857] [info] Device Control!
+[2025-07-29 10:43:12.857] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:12.857] [debug] Node: SN = 964914
+[2025-07-29 10:43:12.857] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:12.857] [debug] Node: PTZCmd = A50F01011E1E1002
+[2025-07-29 10:43:12.857] [debug] Node: Info = 
+[2025-07-29 10:43:12.858] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>9</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:12.858] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361790272;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361790272
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 909b765206a8686d26c4d2621cc8fb40@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>964914</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:12.864] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.864] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1376215863
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1453222993
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 2024154052
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   243
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>9</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.864] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1376215863
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1453222993
+To: <sip:34020000001310000003@192.168.2.64>;tag=1467431200
+Call-ID: 2024154052
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:12.865] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:12.936] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.936] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361790351;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361790351
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 3797ef3fedb48003349d89c036ac02eb@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>422339</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.937] [info] got MESSAGE_NEW
+[2025-07-29 10:43:12.937] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:12.937] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:12.937] [info] Control CmdType: DeviceControl, SN: 422339
+[2025-07-29 10:43:12.937] [info] Device Control!
+[2025-07-29 10:43:12.937] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:12.937] [debug] Node: SN = 422339
+[2025-07-29 10:43:12.937] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:12.937] [debug] Node: PTZCmd = A50F01001E1E1001
+[2025-07-29 10:43:12.937] [debug] Node: Info = 
+[2025-07-29 10:43:12.938] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>10</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:12.939] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361790351;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361790351
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 3797ef3fedb48003349d89c036ac02eb@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>422339</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:12.943] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:12.943] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1161601163
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1225853520
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 1411017225
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   244
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>10</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:12.944] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1161601163
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1225853520
+To: <sip:34020000001310000003@192.168.2.64>;tag=52143463
+Call-ID: 1411017225
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:12.944] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:13.616] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:13.616] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791031;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791031
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 6e989c115e71e2e58392920d59db2500@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>835332</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:13.616] [info] got MESSAGE_NEW
+[2025-07-29 10:43:13.616] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:13.616] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:13.616] [info] Control CmdType: DeviceControl, SN: 835332
+[2025-07-29 10:43:13.616] [info] Device Control!
+[2025-07-29 10:43:13.616] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:13.616] [debug] Node: SN = 835332
+[2025-07-29 10:43:13.616] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:13.616] [debug] Node: PTZCmd = A50F01011E1E1002
+[2025-07-29 10:43:13.616] [debug] Node: Info = 
+[2025-07-29 10:43:13.618] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>11</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:13.618] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791031;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791031
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 6e989c115e71e2e58392920d59db2500@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>835332</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:13.622] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:13.622] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1337463160
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=298499225
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 1544546018
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   244
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>11</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:13.623] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1337463160
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=298499225
+To: <sip:34020000001310000003@192.168.2.64>;tag=1737605267
+Call-ID: 1544546018
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:13.623] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:13.749] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:13.749] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791165;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791165
+To: <sip:34070000002000000001@3507000000>
+Call-ID: d78a437460d8e286104501e83fbba53f@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>237350</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:13.749] [info] got MESSAGE_NEW
+[2025-07-29 10:43:13.750] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:13.750] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:13.750] [info] Control CmdType: DeviceControl, SN: 237350
+[2025-07-29 10:43:13.750] [info] Device Control!
+[2025-07-29 10:43:13.750] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:13.750] [debug] Node: SN = 237350
+[2025-07-29 10:43:13.750] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:13.750] [debug] Node: PTZCmd = A50F01001E1E1001
+[2025-07-29 10:43:13.750] [debug] Node: Info = 
+[2025-07-29 10:43:13.751] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>12</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:13.752] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791165;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791165
+To: <sip:34070000002000000001@3507000000>
+Call-ID: d78a437460d8e286104501e83fbba53f@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>237350</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:13.756] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:13.756] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK833205271
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1134423211
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 879368700
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   244
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>12</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:13.757] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK833205271
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1134423211
+To: <sip:34020000001310000003@192.168.2.64>;tag=494781380
+Call-ID: 879368700
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:13.757] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:14.326] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:14.328] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791742;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791742
+To: <sip:34070000002000000001@3507000000>
+Call-ID: cfbd8b66a75f6ecf99105dbef1da52d8@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>400167</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:14.328] [info] got MESSAGE_NEW
+[2025-07-29 10:43:14.328] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:14.328] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:14.328] [info] Control CmdType: DeviceControl, SN: 400167
+[2025-07-29 10:43:14.328] [info] Device Control!
+[2025-07-29 10:43:14.328] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:14.328] [debug] Node: SN = 400167
+[2025-07-29 10:43:14.328] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:14.328] [debug] Node: PTZCmd = A50F01011E1E1002
+[2025-07-29 10:43:14.328] [debug] Node: Info = 
+[2025-07-29 10:43:14.330] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>13</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:14.330] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791742;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791742
+To: <sip:34070000002000000001@3507000000>
+Call-ID: cfbd8b66a75f6ecf99105dbef1da52d8@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>400167</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:14.335] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:14.335] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK280905854
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1861259377
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 303208492
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   244
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>13</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01011E1E1002</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:14.335] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK280905854
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1861259377
+To: <sip:34020000001310000003@192.168.2.64>;tag=234008127
+Call-ID: 303208492
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:14.335] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:14.446] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:14.447] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791863;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791863
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 9cbd6202a996fb9546a79e93b14c6094@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>681505</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:14.447] [info] got MESSAGE_NEW
+[2025-07-29 10:43:14.447] [info] Deal Message From Head Url: sip:35070000002000000001@192.168.2.241:5065
+[2025-07-29 10:43:14.447] [info] Deal Message Get Device ID: 35070000002000000001
+[2025-07-29 10:43:14.447] [info] Control CmdType: DeviceControl, SN: 681505
+[2025-07-29 10:43:14.447] [info] Device Control!
+[2025-07-29 10:43:14.447] [debug] Node: CmdType = DeviceControl
+[2025-07-29 10:43:14.447] [debug] Node: SN = 681505
+[2025-07-29 10:43:14.447] [debug] Node: DeviceID = 34020000001310000003
+[2025-07-29 10:43:14.447] [debug] Node: PTZCmd = A50F01001E1E1001
+[2025-07-29 10:43:14.447] [debug] Node: Info = 
+[2025-07-29 10:43:14.449] [debug] PTZCmd Message: <?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>14</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+[2025-07-29 10:43:14.449] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.241:5065;branch=z9hG4bK-ViaPtz-1754361791863;rport=5065
+From: <sip:35070000002000000001@192.168.2.241:5065>;tag=FromPtz1754361791863
+To: <sip:34070000002000000001@3507000000>
+Call-ID: 9cbd6202a996fb9546a79e93b14c6094@0.0.0.0
+CSeq: 1 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length:   248
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>681505</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+print request end
+
+[2025-07-29 10:43:14.455] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:14.455] [debug] sip_print request start, request type=25
+MESSAGE sip:34020000001310000003@192.168.2.64 SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport;branch=z9hG4bK1250382038
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1321468488
+To: <sip:34020000001310000003@192.168.2.64>
+Call-ID: 1218511791
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-Forwards: 70
+User-Agent: eXosip/5.0.0
+Content-Length:   244
+
+<?xml version="1.0" encoding="GB2312"?>
+<Control>
+<CmdType>DeviceControl</CmdType>
+<SN>14</SN>
+<DeviceID>34020000001310000003</DeviceID>
+<PTZCmd>A50F01001E1E1001</PTZCmd>
+<Info>
+<ControlPriority>5</ControlPriority>
+</Info>
+</Control>
+
+sip_print request end
+
+[2025-07-29 10:43:14.455] [debug] sip_print response start, response type=25
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.2.101:5065;rport=5065;branch=z9hG4bK1250382038
+From: <sip:34070000002000000001@192.168.2.101:5065>;tag=1321468488
+To: <sip:34020000001310000003@192.168.2.64>;tag=1879427184
+Call-ID: 1218511791
+CSeq: 20 MESSAGE
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:43:14.455] [info] got MESSAGE_ANSWERED: unhandled
+[2025-07-29 10:43:32.644] [debug] Recv Sip Print : 
+
+[2025-07-29 10:43:32.644] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1565244710
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=296008409
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 2126648948
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>9</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:43:32.645] [info] got MESSAGE_NEW
+[2025-07-29 10:43:32.645] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:43:32.645] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:43:32.645] [info] message_notify_deal
+[2025-07-29 10:43:32.645] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1565244710
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=296008409
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 2126648948
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   177
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>9</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:44:32.237] [debug] Recv Sip Print : 
+
+[2025-07-29 10:44:32.238] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1283792503
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=839706309
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 441936688
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   178
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>10</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:44:32.238] [info] got MESSAGE_NEW
+[2025-07-29 10:44:32.238] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:44:32.238] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:44:32.238] [info] message_notify_deal
+[2025-07-29 10:44:32.238] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK1283792503
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=839706309
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 441936688
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   178
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>10</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:45:32.853] [debug] Recv Sip Print : 
+
+[2025-07-29 10:45:32.853] [debug] sip_print request start, request type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK263593751
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=51800062
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1845111526
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   178
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>11</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+sip_print request end
+
+[2025-07-29 10:45:32.853] [info] got MESSAGE_NEW
+[2025-07-29 10:45:32.853] [info] Deal Message From Head Url: sip:34020000001110000001@3407000000.spvmn.cn
+[2025-07-29 10:45:32.853] [info] Deal Message Get Device ID: 34020000001110000001
+[2025-07-29 10:45:32.854] [info] message_notify_deal
+[2025-07-29 10:45:32.854] [debug] 
+print request start
+type=23
+MESSAGE sip:34070000002000000001@3407000000.spvmn.cn SIP/2.0
+Via: SIP/2.0/UDP 192.168.2.64:5060;rport=5060;branch=z9hG4bK263593751
+From: <sip:34020000001110000001@3407000000.spvmn.cn>;tag=51800062
+To: <sip:34070000002000000001@3407000000.spvmn.cn>
+Call-ID: 1845111526
+CSeq: 20 MESSAGE
+Content-Type: Application/MANSCDP+xml
+Max-forwards: 70
+User-agent: Embedded Net DVR/NVR/DVS
+Content-Length:   178
+
+<?xml version="1.0" encoding="gb2312"?>
+<Notify>
+<CmdType>Keepalive</CmdType>
+<SN>11</SN>
+<DeviceID>34020000001110000001</DeviceID>
+<Status>OK</Status>
+<Info>
+</Info>
+</Notify>
+
+print request end
+
+[2025-07-29 10:46:05.332] [debug] Recv Sip Print : 
+
+[2025-07-29 10:46:05.332] [debug] sip_print request start, request type=14
+BYE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d290b4739c0b310f0afdc9a445d2809f;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 30 BYE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:46:05.333] [debug] sip_print response start, response type=14
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d290b4739c0b310f0afdc9a445d2809f;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 30 BYE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:46:05.333] [info] unhandled sip evt type: 14
+[2025-07-29 10:46:05.333] [debug] Recv Sip Print : 
+
+[2025-07-29 10:46:05.333] [debug] sip_print request start, request type=21
+BYE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d290b4739c0b310f0afdc9a445d2809f;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 30 BYE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length: 0
+
+
+sip_print request end
+
+[2025-07-29 10:46:05.333] [debug] sip_print response start, response type=21
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d290b4739c0b310f0afdc9a445d2809f;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 30 BYE
+User-Agent: eXosip/5.0.0
+Content-Length: 0
+
+
+sip_print response end
+
+
+[2025-07-29 10:46:05.333] [info] got CALL_CLOSED: stop pushing rtp stream...
+[2025-07-29 10:46:05.333] [debug] 
+print request start
+type=21
+BYE sip:34020000001310000003@192.168.2.101:5065 SIP/2.0
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d290b4739c0b310f0afdc9a445d2809f;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 30 BYE
+Contact: <sip:35070000002000000001@192.168.2.241:5065>
+Max-forwards: 70
+User-agent: WVP PRO
+Content-Length: 0
+
+
+print request end
+
+[2025-07-29 10:46:05.334] [debug] 
+print response start
+type=21
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 0.0.0.0:5065;rport=5065;branch=z9hG4bK-343638-d290b4739c0b310f0afdc9a445d2809f;received=192.168.2.241
+From: <sip:35070000002000000001@3507000000>;tag=FromInvt1754361775203
+To: <sip:34020000001310000003@3507000000>;tag=8079518
+Call-ID: 73ad4259f0e609aaf9ef31540c347c30@0.0.0.0
+CSeq: 30 BYE
+User-Agent: eXosip/5.0.0
+Content-Len

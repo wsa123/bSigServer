@@ -559,3 +559,1164 @@ events:
         
       exitCode: 0
 ...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      The target system is: Linux -  - arm
+      The host system is: Linux - 5.4.0-150-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/3.30.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/3.30.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-OjvKcc"
+      binary: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-OjvKcc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-OjvKcc'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a7629/fast
+        make: Warning: File 'Makefile' has modification time 3.2 s in the future
+        /usr/bin/make  -f CMakeFiles/cmTC_a7629.dir/build.make CMakeFiles/cmTC_a7629.dir/build
+        make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-OjvKcc'
+        make[1]: Warning: File 'CMakeFiles/cmTC_a7629.dir/flags.make' has modification time 3.2 s in the future
+        Building C object CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o
+        /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc   -v -o CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc
+        Target: arm-linux-gnueabihf
+        Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/cc1 -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/ -isysroot /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccEiEEPg.s
+        GNU C11 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.8.4, GMP version 6.1.2, MPFR version 3.1.5, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include
+        End of search list.
+        GNU C11 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.8.4, GMP version 6.1.2, MPFR version 3.1.5, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 915953f0705cc694d243f21141085774
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o /tmp/ccEiEEPg.s
+        GNU assembler version 2.28.2 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2019.02) 2.28.2.20170706
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+        Linking C executable cmTC_a7629
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a7629.dir/link.txt --verbose=1
+        /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc  -v -Wl,-v -rdynamic CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -o cmTC_a7629
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc
+        COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper
+        Target: arm-linux-gnueabihf
+        Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) 
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_a7629' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDTCL7t.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_a7629 /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        collect2 version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4]
+        /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDTCL7t.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_a7629 /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        GNU ld (Linaro_Binutils-2019.02) 2.28.2.20170706
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_a7629' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+        make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+        make[1]: Leaving directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-OjvKcc'
+        make: warning:  Clock skew detected.  Your build may be incomplete.
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include]
+        end of search list found
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/include]
+        implicit include dirs: [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-OjvKcc']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a7629/fast]
+        ignore line: [make: Warning: File 'Makefile' has modification time 3.2 s in the future]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_a7629.dir/build.make CMakeFiles/cmTC_a7629.dir/build]
+        ignore line: [make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-OjvKcc']
+        ignore line: [make[1]: Warning: File 'CMakeFiles/cmTC_a7629.dir/flags.make' has modification time 3.2 s in the future]
+        ignore line: [Building C object CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc   -v -o CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/cc1 -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/ -isysroot /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccEiEEPg.s]
+        ignore line: [GNU C11 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.8.4  GMP version 6.1.2  MPFR version 3.1.5  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C11 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.8.4  GMP version 6.1.2  MPFR version 3.1.5  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 915953f0705cc694d243f21141085774]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o /tmp/ccEiEEPg.s]
+        ignore line: [GNU assembler version 2.28.2 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2019.02) 2.28.2.20170706]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [Linking C executable cmTC_a7629]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a7629.dir/link.txt --verbose=1]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc  -v -Wl -v -rdynamic CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -o cmTC_a7629]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) ]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_a7629' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        link line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDTCL7t.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_a7629 /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccDTCL7t.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-export-dynamic] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-armhf.so.3] ==> ignore
+          arg [-X] ==> ignore
+          arg [-m] ==> ignore
+          arg [armelf_linux_eabi] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_a7629] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        ignore line: [collect2 version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4]]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccDTCL7t.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_a7629 /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_a7629.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        linker tool for 'C': /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crti.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crt1.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crti.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        implicit dirs: [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/lib;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/lib;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Running the C compiler's linker: "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld" "-v"
+      GNU ld (Linaro_Binutils-2019.02) 2.28.2.20170706
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-8jcSJ9"
+      binary: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-8jcSJ9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-8jcSJ9'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1a06c/fast
+        make: Warning: File 'Makefile' has modification time 3.2 s in the future
+        /usr/bin/make  -f CMakeFiles/cmTC_1a06c.dir/build.make CMakeFiles/cmTC_1a06c.dir/build
+        make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-8jcSJ9'
+        make[1]: Warning: File 'CMakeFiles/cmTC_1a06c.dir/flags.make' has modification time 3.2 s in the future
+        Building CXX object CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o
+        /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++   -v -o CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++
+        Target: arm-linux-gnueabihf
+        Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/cc1plus -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/ -isysroot /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccPaTmbE.s
+        GNU C++14 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.8.4, GMP version 6.1.2, MPFR version 3.1.5, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf/."
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/backward"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf/.
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/backward
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include
+        End of search list.
+        GNU C++14 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.8.4, GMP version 6.1.2, MPFR version 3.1.5, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 92bf6b5e79f37491ed145911db6703d5
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccPaTmbE.s
+        GNU assembler version 2.28.2 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2019.02) 2.28.2.20170706
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+        Linking CXX executable cmTC_1a06c
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1a06c.dir/link.txt --verbose=1
+        /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++  -v -Wl,-v -rdynamic CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1a06c
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++
+        COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper
+        Target: arm-linux-gnueabihf
+        Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) 
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_1a06c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwwKbR9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_1a06c /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        collect2 version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4]
+        /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwwKbR9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_1a06c /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        GNU ld (Linaro_Binutils-2019.02) 2.28.2.20170706
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_1a06c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+        make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+        make[1]: Leaving directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-8jcSJ9'
+        make: warning:  Clock skew detected.  Your build may be incomplete.
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf/.]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/backward]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include]
+        end of search list found
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include/c++/7.4.1]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf/.] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/backward] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include/c++/7.4.1/backward]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/include]
+        implicit include dirs: [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include/c++/7.4.1;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include/c++/7.4.1/backward;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/include;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-8jcSJ9']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1a06c/fast]
+        ignore line: [make: Warning: File 'Makefile' has modification time 3.2 s in the future]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_1a06c.dir/build.make CMakeFiles/cmTC_1a06c.dir/build]
+        ignore line: [make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-8jcSJ9']
+        ignore line: [make[1]: Warning: File 'CMakeFiles/cmTC_1a06c.dir/flags.make' has modification time 3.2 s in the future]
+        ignore line: [Building CXX object CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++   -v -o CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/cc1plus -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/ -isysroot /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccPaTmbE.s]
+        ignore line: [GNU C++14 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.8.4  GMP version 6.1.2  MPFR version 3.1.5  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf/."]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/backward"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/arm-linux-gnueabihf/.]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include/c++/7.4.1/backward]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/include-fixed]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (Linaro GCC 7.4-2019.02) version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.8.4  GMP version 6.1.2  MPFR version 3.1.5  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 92bf6b5e79f37491ed145911db6703d5]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccPaTmbE.s]
+        ignore line: [GNU assembler version 2.28.2 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2019.02) 2.28.2.20170706]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [Linking CXX executable cmTC_1a06c]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1a06c.dir/link.txt --verbose=1]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++  -v -Wl -v -rdynamic CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1a06c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/arm-linux-gnueabihf-g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: '/home/tcwg-buildslave/workspace/tcwg-make-release_0/snapshots/gcc.git~linaro-7.4-2019.02/configure' SHELL=/bin/bash --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libmudflap --enable-lto --enable-shared --without-included-gettext --enable-nls --with-system-zlib --disable-sjlj-exceptions --enable-gnu-unique-object --enable-linker-build-id --disable-libstdcxx-pch --enable-c99 --enable-clocale=gnu --enable-libstdcxx-debug --enable-long-long --with-cloog=no --with-ppl=no --with-isl=no --disable-multilib --with-float=hard --with-fpu=vfpv3-d16 --with-mode=thumb --with-tune=cortex-a9 --with-arch=armv7-a --enable-threads=posix --enable-multiarch --enable-libstdcxx-time=yes --enable-gnu-indirect-function --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/sysroots/arm-linux-gnueabihf --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-checking=release --disable-bootstrap --enable-languages=c,c++,fortran,lto --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release_0/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4] (Linaro GCC 7.4-2019.02) ]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_1a06c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        link line: [ /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwwKbR9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_1a06c /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccwwKbR9.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-export-dynamic] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-armhf.so.3] ==> ignore
+          arg [-X] ==> ignore
+          arg [-m] ==> ignore
+          arg [armelf_linux_eabi] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_1a06c] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        ignore line: [collect2 version 7.4.1 20181213 [linaro-7.4-2019.02 revision 56ec6f6b99cc167ff0c2f8e1a2eed33b1edc85d4]]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../libexec/gcc/arm-linux-gnueabihf/7.4.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwwKbR9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_1a06c /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1 -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_1a06c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        linker tool for 'CXX': /mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crti.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crt1.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crti.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtbegin.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1/crtend.o;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        implicit dirs: [/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf/7.4.1;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc/arm-linux-gnueabihf;/mnt/hgfs/vmvare_share/arm-linux_7.4/lib/gcc;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/lib;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/lib;/mnt/hgfs/vmvare_share/arm-linux_7.4/arm-linux-gnueabihf/libc/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Running the CXX compiler's linker: "/mnt/hgfs/vmvare_share/arm-linux_7.4/bin/../lib/gcc/arm-linux-gnueabihf/7.4.1/../../../../arm-linux-gnueabihf/bin/ld" "-v"
+      GNU ld (Linaro_Binutils-2019.02) 2.28.2.20170706
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      The target system is: Linux -  - arm
+      The host system is: Linux - 5.4.0-150-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/3.30.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/3.30.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-sGM48J"
+      binary: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-sGM48J"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-sGM48J'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8af8e/fast
+        make: Warning: File 'Makefile' has modification time 3.6 s in the future
+        /usr/bin/make  -f CMakeFiles/cmTC_8af8e.dir/build.make CMakeFiles/cmTC_8af8e.dir/build
+        make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-sGM48J'
+        make[1]: Warning: File 'CMakeFiles/cmTC_8af8e.dir/flags.make' has modification time 3.6 s in the future
+        Building C object CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o
+        /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc   -v -o CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc
+        Target: arm-linux-gnueabihf
+        Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/cc1 -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/ -isysroot /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccgbUwzR.s
+        GNU C (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.9.2, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include
+        End of search list.
+        GNU C (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.9.2, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 2e8563e6165969b9304ed81e53ee7fda
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o /tmp/ccgbUwzR.s
+        GNU assembler version 2.24.0 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+        Linking C executable cmTC_8af8e
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8af8e.dir/link.txt --verbose=1
+        /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc  -v -Wl,-v -rdynamic CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -o cmTC_8af8e
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc
+        COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper
+        Target: arm-linux-gnueabihf
+        Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) 
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_8af8e' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/ccyKTxzL.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_8af8e /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        collect2 version 4.9.4 20151028 (prerelease)
+        /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/ccyKTxzL.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_8af8e /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        GNU ld (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git
+        make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+        make[1]: Leaving directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-sGM48J'
+        make: warning:  Clock skew detected.  Your build may be incomplete.
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include]
+        end of search list found
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/include]
+        implicit include dirs: [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-sGM48J']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8af8e/fast]
+        ignore line: [make: Warning: File 'Makefile' has modification time 3.6 s in the future]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_8af8e.dir/build.make CMakeFiles/cmTC_8af8e.dir/build]
+        ignore line: [make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-sGM48J']
+        ignore line: [make[1]: Warning: File 'CMakeFiles/cmTC_8af8e.dir/flags.make' has modification time 3.6 s in the future]
+        ignore line: [Building C object CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc   -v -o CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/cc1 -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/ -isysroot /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccgbUwzR.s]
+        ignore line: [GNU C (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.9.2  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.9.2  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 2e8563e6165969b9304ed81e53ee7fda]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o /tmp/ccgbUwzR.s]
+        ignore line: [GNU assembler version 2.24.0 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o' '-c' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [Linking C executable cmTC_8af8e]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8af8e.dir/link.txt --verbose=1]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc  -v -Wl -v -rdynamic CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -o cmTC_8af8e]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) ]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_8af8e' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        link line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/ccyKTxzL.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_8af8e /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccyKTxzL.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-export-dynamic] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-armhf.so.3] ==> ignore
+          arg [-X] ==> ignore
+          arg [-m] ==> ignore
+          arg [armelf_linux_eabi] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_8af8e] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        ignore line: [collect2 version 4.9.4 20151028 (prerelease)]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/ccyKTxzL.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_8af8e /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_8af8e.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        linker tool for 'C': /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crti.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crt1.o;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crti.o;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        implicit dirs: [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/lib;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/lib;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Running the C compiler's linker: "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld" "-v"
+      GNU ld (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-2WS6cP"
+      binary: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-2WS6cP"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-2WS6cP'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0c7b2/fast
+        make: Warning: File 'Makefile' has modification time 3.8 s in the future
+        /usr/bin/make  -f CMakeFiles/cmTC_0c7b2.dir/build.make CMakeFiles/cmTC_0c7b2.dir/build
+        make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-2WS6cP'
+        make[1]: Warning: File 'CMakeFiles/cmTC_0c7b2.dir/flags.make' has modification time 3.8 s in the future
+        Building CXX object CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o
+        /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++   -v -o CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++
+        Target: arm-linux-gnueabihf
+        Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/cc1plus -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/ -isysroot /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/cc1tI6y6.s
+        GNU C++ (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.9.2, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf/."
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/backward"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed"
+        ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include"
+        ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf/.
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/backward
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include
+        End of search list.
+        GNU C++ (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)
+        	compiled by GNU C version 4.9.2, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: eb2e36f4c9ddf8a2d0a4631034a2e2f0
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc1tI6y6.s
+        GNU assembler version 2.24.0 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+        Linking CXX executable cmTC_0c7b2
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0c7b2.dir/link.txt --verbose=1
+        /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++  -v -Wl,-v -rdynamic CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_0c7b2
+        Using built-in specs.
+        COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++
+        COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper
+        Target: arm-linux-gnueabihf
+        Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu
+        Thread model: posix
+        gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) 
+        COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/
+        LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_0c7b2' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu'
+         /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6gkyT0.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_0c7b2 /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        collect2 version 4.9.4 20151028 (prerelease)
+        /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6gkyT0.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_0c7b2 /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o
+        GNU ld (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git
+        make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+        make[1]: Leaving directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-2WS6cP'
+        make: warning:  Clock skew detected.  Your build may be incomplete.
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf/.]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/backward]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include]
+          add: [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include]
+        end of search list found
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include/c++/4.9.4]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf/.] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/backward] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include/c++/4.9.4/backward]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include]
+        collapse include dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/include]
+        implicit include dirs: [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include/c++/4.9.4;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include/c++/4.9.4/backward;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/include;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-2WS6cP']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0c7b2/fast]
+        ignore line: [make: Warning: File 'Makefile' has modification time 3.8 s in the future]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_0c7b2.dir/build.make CMakeFiles/cmTC_0c7b2.dir/build]
+        ignore line: [make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-2WS6cP']
+        ignore line: [make[1]: Warning: File 'CMakeFiles/cmTC_0c7b2.dir/flags.make' has modification time 3.8 s in the future]
+        ignore line: [Building CXX object CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++   -v -o CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/cc1plus -quiet -v -imultilib . -imultiarch arm-linux-gnueabihf -iprefix /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/ -isysroot /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -march=armv7-a -mtune=cortex-a9 -mfloat-abi=hard -mfpu=vfpv3-d16 -mthumb -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/cc1tI6y6.s]
+        ignore line: [GNU C++ (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.9.2  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf/."]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/backward"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include/arm-linux-gnueabihf"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed"]
+        ignore line: [ignoring duplicate directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/../../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include/arm-linux-gnueabihf"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/arm-linux-gnueabihf/.]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include/c++/4.9.4/backward]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/include-fixed]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/include]
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++ (Linaro GCC 4.9-2016.02) version 4.9.4 20151028 (prerelease) (arm-linux-gnueabihf)]
+        ignore line: [	compiled by GNU C version 4.9.2  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: eb2e36f4c9ddf8a2d0a4631034a2e2f0]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/as -v -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc1tI6y6.s]
+        ignore line: [GNU assembler version 2.24.0 (arm-linux-gnueabihf) using BFD version (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        ignore line: [Linking CXX executable cmTC_0c7b2]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0c7b2.dir/link.txt --verbose=1]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++  -v -Wl -v -rdynamic CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_0c7b2]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper]
+        ignore line: [Target: arm-linux-gnueabihf]
+        ignore line: [Configured with: /home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/snapshots/gcc-linaro-4.9-2016.02/configure SHELL=/bin/bash --with-bugurl=https://bugs.linaro.org --with-mpc=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-mpfr=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gmp=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu --with-gnu-as --with-gnu-ld --disable-libstdcxx-pch --disable-libmudflap --with-cloog=no --with-ppl=no --with-isl=no --disable-nls --enable-c99 --with-tune=cortex-a9 --with-arch=armv7-a --with-fpu=vfpv3-d16 --with-float=hard --with-mode=thumb --disable-multilib --enable-multiarch --with-build-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/sysroots/arm-linux-gnueabihf --enable-lto --enable-linker-build-id --enable-long-long --enable-shared --with-sysroot=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu/arm-linux-gnueabihf/libc --enable-languages=c,c++,fortran,lto --enable-checking=release --disable-bootstrap --with-bugurl=https://bugs.linaro.org --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu --target=arm-linux-gnueabihf --prefix=/home/tcwg-buildslave/workspace/tcwg-make-release/label/tcwg-x86_64-ex40/target/arm-linux-gnueabihf/_build/builds/destdir/x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 4.9.4 20151028 (prerelease) (Linaro GCC 4.9-2016.02) ]
+        ignore line: [COMPILER_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/:/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib/:/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_0c7b2' '-shared-libgcc' '-march=armv7-a' '-mtune=cortex-a9' '-mfloat-abi=hard' '-mfpu=vfpv3-d16' '-mthumb' '-mtls-dialect=gnu']
+        link line: [ /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/collect2 -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6gkyT0.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_0c7b2 /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc6gkyT0.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-export-dynamic] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-armhf.so.3] ==> ignore
+          arg [-X] ==> ignore
+          arg [-m] ==> ignore
+          arg [armelf_linux_eabi] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_0c7b2] ==> ignore
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib]
+          arg [-L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o]
+          arg [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        ignore line: [collect2 version 4.9.4 20151028 (prerelease)]
+        ignore line: [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld -plugin /mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/liblto_plugin.so -plugin-opt=/mnt/hgfs/vmvare_share/arm-linux/bin/../libexec/gcc/arm-linux-gnueabihf/4.9.4/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6gkyT0.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc --build-id --eh-frame-hdr -export-dynamic -dynamic-linker /lib/ld-linux-armhf.so.3 -X -m armelf_linux_eabi -o cmTC_0c7b2 /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4 -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc -L/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib -L/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib -v CMakeFiles/cmTC_0c7b2.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o /mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        linker tool for 'CXX': /mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crt1.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crt1.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crti.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crti.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o]
+        collapse obj [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib/crtn.o] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc] ==> [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/lib]
+        collapse library dir [/mnt/hgfs/vmvare_share/arm-linux/bin/../arm-linux-gnueabihf/libc/usr/lib] ==> [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crt1.o;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crti.o;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtbegin.o;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4/crtend.o;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib/crtn.o]
+        implicit dirs: [/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf/4.9.4;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc/arm-linux-gnueabihf;/mnt/hgfs/vmvare_share/arm-linux/lib/gcc;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/lib;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/lib;/mnt/hgfs/vmvare_share/arm-linux/arm-linux-gnueabihf/libc/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      Running the CXX compiler's linker: "/mnt/hgfs/vmvare_share/arm-linux/bin/../lib/gcc/arm-linux-gnueabihf/4.9.4/../../../../arm-linux-gnueabihf/bin/ld" "-v"
+      GNU ld (Linaro_Binutils-2016.02) 2.24.0.20141017 Linaro 2014_11-3-git
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake:34 (try_compile)"
+      - "/usr/local/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake:87 (_record_compiler_features)"
+      - "/usr/local/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake:124 (_record_compiler_features_cxx)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake:70 (cmake_record_cxx_compile_features)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:83 (CMAKE_DETERMINE_COMPILER_SUPPORT)"
+      - "CMakeLists.txt:16 (project)"
+    checks:
+      - "Detecting CXX compile features"
+    directories:
+      source: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-08Dnuw"
+      binary: "/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-08Dnuw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_FEATURE_TEST"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-08Dnuw'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_57fb3/fast
+        make: Warning: File 'Makefile' has modification time 3.9 s in the future
+        /usr/bin/make  -f CMakeFiles/cmTC_57fb3.dir/build.make CMakeFiles/cmTC_57fb3.dir/build
+        make[1]: Entering directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-08Dnuw'
+        make[1]: Warning: File 'CMakeFiles/cmTC_57fb3.dir/flags.make' has modification time 3.9 s in the future
+        Building CXX object CMakeFiles/cmTC_57fb3.dir/feature_tests.cxx.o
+        /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++   -std=c++14 -o CMakeFiles/cmTC_57fb3.dir/feature_tests.cxx.o -c /mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-08Dnuw/feature_tests.cxx
+        Linking CXX executable cmTC_57fb3
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_57fb3.dir/link.txt --verbose=1
+        /mnt/hgfs/vmvare_share/arm-linux/bin/arm-linux-gnueabihf-g++ -rdynamic CMakeFiles/cmTC_57fb3.dir/feature_tests.cxx.o -o cmTC_57fb3
+        make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+        make[1]: Leaving directory '/mnt/hgfs/vmvare_share/project/project_c/bSigServer/CMakeFiles/CMakeScratch/TryCompile-08Dnuw'
+        make: warning:  Clock skew detected.  Your build may be incomplete.
+        
+      exitCode: 0
+...

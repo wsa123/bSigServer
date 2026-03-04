@@ -86,7 +86,6 @@ public:
 			curl = nullptr;
 			printf("curl Init Failed!");
 		}
-    //    load(filepath.c_str());
     }
 
     ~Device(){}

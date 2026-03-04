@@ -1,0 +1,158 @@
+2025-07-29 10:32:20.205 I [MediaServer] [6667-MediaServer] System.cpp:197 systemSetup | core文件大小设置为:10485760
+2025-07-29 10:32:20.207 I [MediaServer] [6667-MediaServer] System.cpp:206 systemSetup | 文件最大描述符个数设置为:524288
+2025-07-29 10:32:20.208 I [MediaServer] [6667-MediaServer] main.cpp:271 start_main | ZLMediaKit(git hash:/,branch:,build time:2025-03-04T09:09:27)
+2025-07-29 10:32:20.211 D [MediaServer] [6667-stamp thread] util.cpp:391 operator() | Stamp thread started
+2025-07-29 10:32:20.213 I [MediaServer] [6667-MediaServer] EventPoller.cpp:616 EventPollerPool | EventPoller created size: 4
+2025-07-29 10:32:20.214 I [MediaServer] [6667-MediaServer] main.cpp:396 start_main | 已启动http api 接口
+2025-07-29 10:32:20.214 I [MediaServer] [6667-MediaServer] main.cpp:398 start_main | 已启动http hook 接口
+2025-07-29 10:32:20.215 W [MediaServer] [6667-MediaServer] sockutil.cpp:433 bind_sock6 | Bind socket failed: permission denied
+2025-07-29 10:32:20.215 E [MediaServer] [6667-MediaServer] main.cpp:448 start_main | Start server failed: Listen on :: 554 failed: permission denied
+2025-07-29 10:32:21.216 I [MediaServer] [6667-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 0
+2025-07-29 10:32:21.216 I [MediaServer] [6667-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 1
+2025-07-29 10:32:21.217 I [MediaServer] [6667-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 2
+2025-07-29 10:32:21.217 I [MediaServer] [6667-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 3
+2025-07-29 10:32:21.218 I [MediaServer] [6667-MediaServer] logger.cpp:91 ~Logger | 
+2025-07-29 10:34:14.316 I [MediaServer] [9178-MediaServer] System.cpp:197 systemSetup | core文件大小设置为:4294967295
+2025-07-29 10:34:14.317 I [MediaServer] [9178-MediaServer] System.cpp:206 systemSetup | 文件最大描述符个数设置为:524288
+2025-07-29 10:34:14.318 I [MediaServer] [9178-MediaServer] main.cpp:271 start_main | ZLMediaKit(git hash:/,branch:,build time:2025-03-04T09:09:27)
+2025-07-29 10:34:14.320 D [MediaServer] [9178-stamp thread] util.cpp:391 operator() | Stamp thread started
+2025-07-29 10:34:14.323 I [MediaServer] [9178-MediaServer] EventPoller.cpp:616 EventPollerPool | EventPoller created size: 4
+2025-07-29 10:34:14.324 I [MediaServer] [9178-MediaServer] main.cpp:396 start_main | 已启动http api 接口
+2025-07-29 10:34:14.324 I [MediaServer] [9178-MediaServer] main.cpp:398 start_main | 已启动http hook 接口
+2025-07-29 10:34:14.325 I [MediaServer] [9178-MediaServer] TcpServer.cpp:242 start_l | TCP server listening on [::]: 554
+2025-07-29 10:34:14.326 I [MediaServer] [9178-MediaServer] TcpServer.cpp:242 start_l | TCP server listening on [::]: 1935
+2025-07-29 10:34:14.327 I [MediaServer] [9178-MediaServer] TcpServer.cpp:242 start_l | TCP server listening on [::]: 18082
+2025-07-29 10:34:14.328 I [MediaServer] [9178-MediaServer] TcpServer.cpp:242 start_l | TCP server listening on [::]: 443
+2025-07-29 10:34:14.331 I [MediaServer] [9178-MediaServer] UdpServer.cpp:128 start_l | UDP server bind to [::]: 10000
+2025-07-29 10:34:14.332 I [MediaServer] [9178-MediaServer] TcpServer.cpp:242 start_l | TCP server listening on [::]: 10000
+2025-07-29 10:34:14.334 I [MediaServer] [9178-MediaServer] UdpServer.cpp:128 start_l | UDP server bind to [::]: 9000
+2025-07-29 10:36:52.776 I [MediaServer] [9178-event poller 3] RtpProcess.cpp:296 operator() | 29B9395B(192.168.2.64:62000) 允许RTP推流
+2025-07-29 10:36:52.820 I [MediaServer] [9178-event poller 3] GB28181Process.cpp:198 onRtpDecode | 29B9395B judged to be PS
+2025-07-29 10:36:52.820 I [MediaServer] [9178-event poller 3] Decoder.cpp:151 onTrack | Got track: H264
+2025-07-29 10:36:52.820 I [MediaServer] [9178-event poller 3] Decoder.cpp:105 onStream | Add track finished
+2025-07-29 10:36:52.920 D [MediaServer] [9178-event poller 3] MediaSink.cpp:196 emitAllTrackReady | All track ready use 98ms
+2025-07-29 10:36:52.921 I [MediaServer] [9178-event poller 3] MediaSource.cpp:498 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:36:52.921 I [MediaServer] [9178-event poller 3] MultiMediaSourceMuxer.cpp:593 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/29B9395B , codec info: mpeg4-generic[8000/1/16] H264[1280/720/22] 
+2025-07-29 10:36:52.921 I [MediaServer] [9178-event poller 3] MediaSource.cpp:498 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:36:52.921 I [MediaServer] [9178-event poller 3] MediaSource.cpp:498 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:36:52.921 I [MediaServer] [9178-event poller 3] MediaSource.cpp:498 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:36:55.022 I [MediaServer] [9178-event poller 3] MediaSource.cpp:498 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:36:55.736 I [MediaServer] [9178-event poller 3] PSEncoder.cpp:38 PSEncoderImp | 0xf431abb0 700004699
+2025-07-29 10:36:55.739 I [MediaServer] [9178-event poller 3] RtpSender.cpp:176 startSend | start udp active send rtp to: 192.168.2.241:30000
+2025-07-29 10:36:55.741 I [MediaServer] [9178-event poller 3] Rtsp.cpp:471 getPortPair | got port from pool:32174-32175
+2025-07-29 10:36:55.742 I [MediaServer] [9178-event poller 3] RtpSender.cpp:316 onConnect | startSend rtp success: 192.168.2.241:30000, data_type: 1, con_type: 1
+2025-07-29 10:36:55.742 D [MediaServer] [9178-event poller 3] WebApi.cpp:274 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B9395B&ssrc=0700004699&dst_url=192.168.2.241&dst_port=30000&is_udp=1
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+	"code" : 0,
+	"local_port" : 32174
+}
+
+
+2025-07-29 10:39:14.332 W [MediaServer] [9178-work poller 0] sockutil.cpp:376 getSystemDomainIP | getaddrinfo failed: report.zlmediakit.com
+2025-07-29 10:41:14.838 D [MediaServer] [9178-event poller 2] WebApi.cpp:274 http api debug | 
+# request:
+GET /index/api/stopSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=5F5E101
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+	"code" : -500,
+	"msg" : "can not find the stream"
+}
+
+
+2025-07-29 10:42:57.823 I [MediaServer] [9178-event poller 1] RtpProcess.cpp:296 operator() | 29B92A32(192.168.2.64:62002) 允许RTP推流
+2025-07-29 10:42:57.870 I [MediaServer] [9178-event poller 1] GB28181Process.cpp:198 onRtpDecode | 29B92A32 judged to be PS
+2025-07-29 10:42:57.920 I [MediaServer] [9178-event poller 1] Decoder.cpp:151 onTrack | Got track: H264
+2025-07-29 10:42:57.920 I [MediaServer] [9178-event poller 1] Decoder.cpp:105 onStream | Add track finished
+2025-07-29 10:42:58.070 D [MediaServer] [9178-event poller 1] MediaSink.cpp:196 emitAllTrackReady | All track ready use 150ms
+2025-07-29 10:42:58.071 I [MediaServer] [9178-event poller 1] MediaSource.cpp:498 emitEvent | 媒体注册:fmp4://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:42:58.072 I [MediaServer] [9178-event poller 1] MultiMediaSourceMuxer.cpp:593 onAllTrackReady | stream: rtp://__defaultVhost__/rtp/29B92A32 , codec info: mpeg4-generic[8000/1/16] H264[1280/720/22] 
+2025-07-29 10:42:58.072 I [MediaServer] [9178-event poller 1] MediaSource.cpp:498 emitEvent | 媒体注册:rtmp://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:42:58.072 I [MediaServer] [9178-event poller 1] MediaSource.cpp:498 emitEvent | 媒体注册:rtsp://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:42:58.072 I [MediaServer] [9178-event poller 1] MediaSource.cpp:498 emitEvent | 媒体注册:ts://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:43:00.522 I [MediaServer] [9178-event poller 1] MediaSource.cpp:498 emitEvent | 媒体注册:hls://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:43:00.805 I [MediaServer] [9178-event poller 1] PSEncoder.cpp:38 PSEncoderImp | 0xf572d130 700000818
+2025-07-29 10:43:00.805 I [MediaServer] [9178-event poller 1] RtpSender.cpp:176 startSend | start udp active send rtp to: 192.168.2.241:30002
+2025-07-29 10:43:00.805 I [MediaServer] [9178-event poller 1] Rtsp.cpp:471 getPortPair | got port from pool:34672-34673
+2025-07-29 10:43:00.806 I [MediaServer] [9178-event poller 1] RtpSender.cpp:316 onConnect | startSend rtp success: 192.168.2.241:30002, data_type: 1, con_type: 1
+2025-07-29 10:43:00.807 D [MediaServer] [9178-event poller 1] WebApi.cpp:274 http api debug | 
+# request:
+GET /index/api/startSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=29B92A32&ssrc=0700000818&dst_url=192.168.2.241&dst_port=30002&is_udp=1
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+	"code" : 0,
+	"local_port" : 34672
+}
+
+
+2025-07-29 10:46:05.338 D [MediaServer] [9178-event poller 1] WebApi.cpp:274 http api debug | 
+# request:
+GET /index/api/stopSendRtp?secret=035c73f7bb6b4889a715d9eb2d1925cc&vhost=__defaultVhost__&app=rtp&stream=5F5E101
+# header:
+Accept : */*
+Host : 127.0.0.1:18082
+# content:
+
+# response:
+{
+	"code" : -500,
+	"msg" : "can not find the stream"
+}
+
+
+2025-07-29 10:46:28.829 I [MediaServer] [9178-MediaServer] main.cpp:464 operator() | SIGINT:exit
+2025-07-29 10:46:28.829 I [MediaServer] [9178-MediaServer] UdpServer.cpp:63 ~UdpServer | Close udp server [::]: 9000
+2025-07-29 10:46:28.829 I [MediaServer] [9178-MediaServer] TcpServer.cpp:51 ~TcpServer | Close tcp server [::]: 10000
+2025-07-29 10:46:28.829 I [MediaServer] [9178-MediaServer] UdpServer.cpp:63 ~UdpServer | Close udp server [::]: 10000
+2025-07-29 10:46:28.830 W [MediaServer] [9178-MediaServer] RtpSession.cpp:71 onError | 4-31(192.168.2.64:62002) __defaultVhost__/rtp/29B92A32 255(Server shutdown)
+2025-07-29 10:46:28.830 W [MediaServer] [9178-MediaServer] RtpProcess.cpp:66 ~RtpProcess | 29B92A32(192.168.2.64:62002) RTP推流器(__defaultVhost__/rtp/29B92A32)断开,耗时(s):211
+2025-07-29 10:46:28.833 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:46:28.834 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:46:28.834 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:46:28.835 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:46:28.835 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/29B92A32
+2025-07-29 10:46:28.836 W [MediaServer] [9178-MediaServer] RtpSession.cpp:71 onError | 1-29(192.168.2.64:62000) __defaultVhost__/rtp/29B9395B 255(Server shutdown)
+2025-07-29 10:46:28.836 W [MediaServer] [9178-event poller 1] RtpSender.cpp:34 ~RtpSender | Exception occurred: bad_weak_ptr
+2025-07-29 10:46:28.836 I [MediaServer] [9178-event poller 1] PSEncoder.cpp:42 ~PSEncoderImp | 0xf572d130
+2025-07-29 10:46:28.836 I [MediaServer] [9178-event poller 1] Rtsp.cpp:480 operator() | return port to pool:34672-34673
+2025-07-29 10:46:28.836 W [MediaServer] [9178-MediaServer] RtpProcess.cpp:66 ~RtpProcess | 29B9395B(192.168.2.64:62000) RTP推流器(__defaultVhost__/rtp/29B9395B)断开,耗时(s):576
+2025-07-29 10:46:28.843 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:hls://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:46:28.844 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:ts://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:46:28.844 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:rtsp://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:46:28.844 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:rtmp://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:46:28.844 I [MediaServer] [9178-MediaServer] MediaSource.cpp:498 emitEvent | 媒体注销:fmp4://__defaultVhost__/rtp/29B9395B
+2025-07-29 10:46:28.845 W [MediaServer] [9178-event poller 3] RtpSender.cpp:34 ~RtpSender | Exception occurred: bad_weak_ptr
+2025-07-29 10:46:28.845 I [MediaServer] [9178-event poller 3] PSEncoder.cpp:42 ~PSEncoderImp | 0xf431abb0
+2025-07-29 10:46:28.845 I [MediaServer] [9178-event poller 3] Rtsp.cpp:480 operator() | return port to pool:32174-32175
+2025-07-29 10:46:28.846 I [MediaServer] [9178-MediaServer] TcpServer.cpp:51 ~TcpServer | Close tcp server [::]: 443
+2025-07-29 10:46:28.846 I [MediaServer] [9178-MediaServer] TcpServer.cpp:51 ~TcpServer | Close tcp server [::]: 18082
+2025-07-29 10:46:28.846 I [MediaServer] [9178-MediaServer] TcpServer.cpp:51 ~TcpServer | Close tcp server [::]: 1935
+2025-07-29 10:46:28.846 I [MediaServer] [9178-MediaServer] TcpServer.cpp:51 ~TcpServer | Close tcp server [::]: 554
+2025-07-29 10:46:28.847 I [MediaServer] [9178-MediaServer] main.cpp:489 start_main | 程序退出中,请等待...
+2025-07-29 10:46:29.847 I [MediaServer] [9178-MediaServer] main.cpp:491 start_main | 程序退出完毕!
+2025-07-29 10:46:29.848 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | work poller 0
+2025-07-29 10:46:29.848 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | work poller 1
+2025-07-29 10:46:29.849 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | work poller 2
+2025-07-29 10:46:29.849 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | work poller 3
+2025-07-29 10:46:29.850 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 0
+2025-07-29 10:46:29.850 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 1
+2025-07-29 10:46:29.850 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 2
+2025-07-29 10:46:29.851 I [MediaServer] [9178-MediaServer] EventPoller.cpp:112 ~EventPoller | event poller 3
+2025-07-29 10:46:29.851 I [MediaServer] [9178-MediaServer] logger.cpp:91 ~Logger | 
